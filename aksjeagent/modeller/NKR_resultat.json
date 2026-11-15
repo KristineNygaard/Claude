@@ -1,250 +1,250 @@
 {
  "ticker": "NKR",
- "kurs": 18.45,
+ "kurs": 19.7,
  "wacc": 9.7,
  "ke": 9.7,
  "scenarier": {
   "Svak": {
-   "per_aksje": 6.1,
-   "oppside_pct": -66.9,
+   "per_aksje": 6.3,
+   "oppside_pct": -68.1,
    "sannsynlighet": 0.2,
-   "andel_terminal_pct": 54,
-   "beskrivelse": "USA-kontrakten gir lav margin, og resten av Syncrolift og Techano går i null. EBIT-margin 8 %.",
-   "rader": [
-    {
-     "aar": 1,
-     "omsetning": 742,
-     "vekst": 3.0,
-     "margin": 3.5,
-     "fcff": 12
-    },
-    {
-     "aar": 2,
-     "omsetning": 764,
-     "vekst": 3.0,
-     "margin": 5.0,
-     "fcff": 21
-    },
-    {
-     "aar": 3,
-     "omsetning": 787,
-     "vekst": 3.0,
-     "margin": 6.5,
-     "fcff": 31
-    },
-    {
-     "aar": 4,
-     "omsetning": 810,
-     "vekst": 3.0,
-     "margin": 8.0,
-     "fcff": 41
-    },
-    {
-     "aar": 5,
-     "omsetning": 835,
-     "vekst": 3.0,
-     "margin": 8.0,
-     "fcff": 42
-    },
-    {
-     "aar": 6,
-     "omsetning": 858,
-     "vekst": 2.8,
-     "margin": 8.0,
-     "fcff": 44
-    },
-    {
-     "aar": 7,
-     "omsetning": 880,
-     "vekst": 2.6,
-     "margin": 8.0,
-     "fcff": 46
-    },
-    {
-     "aar": 8,
-     "omsetning": 901,
-     "vekst": 2.4,
-     "margin": 8.0,
-     "fcff": 48
-    },
-    {
-     "aar": 9,
-     "omsetning": 921,
-     "vekst": 2.2,
-     "margin": 8.0,
-     "fcff": 50
-    },
-    {
-     "aar": 10,
-     "omsetning": 940,
-     "vekst": 2.0,
-     "margin": 8.0,
-     "fcff": 51
-    }
-   ]
-  },
-  "Basis": {
-   "per_aksje": 12.0,
-   "oppside_pct": -35.1,
-   "sannsynlighet": 0.5,
-   "andel_terminal_pct": 58,
-   "beskrivelse": "Tilbake til 2023–2024-nivå: EBIT-margin ca. 14 % (EBITDA 17–18 %). Ordrereserven gir vekst.",
+   "andel_terminal_pct": 56,
+   "beskrivelse": "Kontrakten gir omsetning, men lav margin. Resten av Syncrolift og Techano er svake. EBIT-margin 8 %.",
    "rader": [
     {
      "aar": 1,
      "omsetning": 828,
      "vekst": 15.0,
-     "margin": 5.0,
-     "fcff": -11
+     "margin": 3.5,
+     "fcff": -21
     },
     {
      "aar": 2,
-     "omsetning": 927,
-     "vekst": 12.0,
-     "margin": 8.0,
-     "fcff": 18
+     "omsetning": 869,
+     "vekst": 5.0,
+     "margin": 5.0,
+     "fcff": 17
     },
     {
      "aar": 3,
-     "omsetning": 1002,
-     "vekst": 8.0,
-     "margin": 11.0,
-     "fcff": 56
+     "omsetning": 887,
+     "vekst": 2.0,
+     "margin": 6.5,
+     "fcff": 38
     },
     {
      "aar": 4,
-     "omsetning": 1062,
-     "vekst": 6.0,
-     "margin": 14.0,
-     "fcff": 92
+     "omsetning": 905,
+     "vekst": 2.0,
+     "margin": 8.0,
+     "fcff": 49
     },
     {
      "aar": 5,
-     "omsetning": 1115,
-     "vekst": 5.0,
-     "margin": 14.0,
-     "fcff": 100
+     "omsetning": 923,
+     "vekst": 2.0,
+     "margin": 8.0,
+     "fcff": 50
     },
     {
      "aar": 6,
-     "omsetning": 1165,
-     "vekst": 4.5,
-     "margin": 14.0,
-     "fcff": 107
+     "omsetning": 941,
+     "vekst": 2.0,
+     "margin": 8.0,
+     "fcff": 51
     },
     {
      "aar": 7,
-     "omsetning": 1211,
-     "vekst": 4.0,
-     "margin": 14.0,
-     "fcff": 114
+     "omsetning": 960,
+     "vekst": 2.0,
+     "margin": 8.0,
+     "fcff": 52
     },
     {
      "aar": 8,
-     "omsetning": 1254,
-     "vekst": 3.5,
+     "omsetning": 979,
+     "vekst": 2.0,
+     "margin": 8.0,
+     "fcff": 53
+    },
+    {
+     "aar": 9,
+     "omsetning": 999,
+     "vekst": 2.0,
+     "margin": 8.0,
+     "fcff": 54
+    },
+    {
+     "aar": 10,
+     "omsetning": 1019,
+     "vekst": 2.0,
+     "margin": 8.0,
+     "fcff": 56
+    }
+   ]
+  },
+  "Basis": {
+   "per_aksje": 12.6,
+   "oppside_pct": -35.8,
+   "sannsynlighet": 0.5,
+   "andel_terminal_pct": 59,
+   "beskrivelse": "Saronic-kontrakten løfter omsetningen ca. 30 % i 2027. Margin tilbake til 2023–2024-nivå (EBIT ca. 14 %).",
+   "rader": [
+    {
+     "aar": 1,
+     "omsetning": 936,
+     "vekst": 30.0,
+     "margin": 5.0,
+     "fcff": -50
+    },
+    {
+     "aar": 2,
+     "omsetning": 1076,
+     "vekst": 15.0,
+     "margin": 8.0,
+     "fcff": 11
+    },
+    {
+     "aar": 3,
+     "omsetning": 1130,
+     "vekst": 5.0,
+     "margin": 11.0,
+     "fcff": 75
+    },
+    {
+     "aar": 4,
+     "omsetning": 1175,
+     "vekst": 4.0,
+     "margin": 14.0,
+     "fcff": 110
+    },
+    {
+     "aar": 5,
+     "omsetning": 1222,
+     "vekst": 4.0,
+     "margin": 14.0,
+     "fcff": 115
+    },
+    {
+     "aar": 6,
+     "omsetning": 1268,
+     "vekst": 3.7,
      "margin": 14.0,
      "fcff": 120
     },
     {
-     "aar": 9,
-     "omsetning": 1292,
-     "vekst": 3.0,
+     "aar": 7,
+     "omsetning": 1311,
+     "vekst": 3.4,
      "margin": 14.0,
      "fcff": 126
     },
     {
+     "aar": 8,
+     "omsetning": 1351,
+     "vekst": 3.1,
+     "margin": 14.0,
+     "fcff": 131
+    },
+    {
+     "aar": 9,
+     "omsetning": 1389,
+     "vekst": 2.8,
+     "margin": 14.0,
+     "fcff": 137
+    },
+    {
      "aar": 10,
-     "omsetning": 1324,
+     "omsetning": 1424,
      "vekst": 2.5,
      "margin": 14.0,
-     "fcff": 132
+     "fcff": 142
     }
    ]
   },
   "Sterk": {
-   "per_aksje": 19.5,
-   "oppside_pct": 5.6,
+   "per_aksje": 21.6,
+   "oppside_pct": 9.8,
    "sannsynlighet": 0.3,
    "andel_terminal_pct": 59,
-   "beskrivelse": "Ny toppsyklus for Syncrolift som i de beste årene (EBITDA ca. 25–30 %). EBIT-margin 20 %.",
+   "beskrivelse": "Flere store skipsløft etter Saronic. Ny toppsyklus som i 2020–2021 (EBIT-margin 20 %).",
    "rader": [
     {
      "aar": 1,
-     "omsetning": 864,
-     "vekst": 20.0,
+     "omsetning": 1008,
+     "vekst": 40.0,
      "margin": 6.5,
-     "fcff": -14
+     "fcff": -64
     },
     {
      "aar": 2,
-     "omsetning": 1002,
-     "vekst": 16.0,
+     "omsetning": 1210,
+     "vekst": 20.0,
      "margin": 11.0,
-     "fcff": 31
+     "fcff": 23
     },
     {
      "aar": 3,
-     "omsetning": 1123,
-     "vekst": 12.0,
+     "omsetning": 1331,
+     "vekst": 10.0,
      "margin": 15.5,
-     "fcff": 88
+     "fcff": 112
     },
     {
      "aar": 4,
-     "omsetning": 1212,
-     "vekst": 8.0,
+     "omsetning": 1410,
+     "vekst": 6.0,
      "margin": 20.0,
-     "fcff": 153
+     "fcff": 188
     },
     {
      "aar": 5,
-     "omsetning": 1285,
-     "vekst": 6.0,
+     "omsetning": 1481,
+     "vekst": 5.0,
      "margin": 20.0,
-     "fcff": 171
+     "fcff": 203
     },
     {
      "aar": 6,
-     "omsetning": 1354,
-     "vekst": 5.4,
+     "omsetning": 1549,
+     "vekst": 4.6,
      "margin": 20.0,
-     "fcff": 184
+     "fcff": 214
     },
     {
      "aar": 7,
-     "omsetning": 1419,
-     "vekst": 4.8,
+     "omsetning": 1614,
+     "vekst": 4.2,
      "margin": 20.0,
-     "fcff": 195
+     "fcff": 226
     },
     {
      "aar": 8,
-     "omsetning": 1479,
-     "vekst": 4.2,
+     "omsetning": 1675,
+     "vekst": 3.8,
      "margin": 20.0,
-     "fcff": 207
+     "fcff": 237
     },
     {
      "aar": 9,
-     "omsetning": 1532,
-     "vekst": 3.6,
+     "omsetning": 1732,
+     "vekst": 3.4,
      "margin": 20.0,
-     "fcff": 218
+     "fcff": 247
     },
     {
      "aar": 10,
-     "omsetning": 1578,
+     "omsetning": 1784,
      "vekst": 3.0,
      "margin": 20.0,
-     "fcff": 228
+     "fcff": 258
     }
    ]
   }
  },
- "vektet_verdi": 13.1,
- "vektet_oppside_pct": -29.2,
- "kjop_under_mos": 9.1,
+ "vektet_verdi": 14.0,
+ "vektet_oppside_pct": -28.7,
+ "kjop_under_mos": 9.8,
  "sikkerhetsmargin_pct": 30,
  "sensitivitet": {
   "wacc": [
@@ -261,27 +261,27 @@
   ],
   "verdi": [
    [
-    13.4,
-    12.5,
-    11.7,
-    11.0,
-    10.4
+    14.2,
+    13.2,
+    12.4,
+    11.6,
+    11.0
    ],
    [
-    13.9,
-    12.9,
+    14.7,
+    13.6,
+    12.6,
+    11.8,
+    11.1
+   ],
+   [
+    15.3,
+    14.0,
+    13.0,
     12.0,
-    11.2,
-    10.5
-   ],
-   [
-    14.5,
-    13.3,
-    12.3,
-    11.4,
-    10.7
+    11.2
    ]
   ]
  },
- "omvendt_dcf_vekst_pct": 18.8
+ "omvendt_dcf_vekst_pct": 20.4
 }

@@ -6,10 +6,16 @@ Ved kjøp eller salg skal `portefolje.json` oppdateres i samme commit.
 
 ---
 
+## 2026-11-15 Ukesrapport uke 46
+- Anbefaling: ingen handling. Nekkar: Saronic Technologies-kontrakt over USD 100 mill. Toppscenario nå 21,60, kurs 19,70. Salgsråd fra 11.11 trukket tilbake.
+- Etikk: Saronic lager ubemannede fartøy for det amerikanske forsvaret. Kristine bedt om å ta stilling. Nekkar er tidligere godkjent av henne.
+- Protector 484 kr, fullt priset (ca. 10 % i året). Hold, ikke kjøp mer.
+- Kristines valg: venter på svar.
+
 ## 2026-11-11 Nekkar over toppscenarioet
 - Kristine: Nekkar koster 19,70 kr. Det er over toppscenarioet i DCF (19,50 kr), så §11 sier at salg av en del bør vurderes.
 - Anbefaling: selg ca. en tredjedel (215 av 646 aksjer) med kursgrense 19,50 kr, behold resten for USA-kontrakten. Ca. 4 200 kr frigjøres, kontanter da ca. 6 900 kr.
-- Kristines valg: venter på svar.
+- Kristines valg: ikke svart. Rådet trukket tilbake 15.11 etter at kontraktsverdien (ca. 940 MNOK) løftet toppscenarioet til 21,60 kr.
 
 ## 2026-11-08 Ukesrapport uke 45
 - Ingen svar fra Kristine på rapporten 1.11.

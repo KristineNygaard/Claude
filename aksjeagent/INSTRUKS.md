@@ -24,13 +24,11 @@ Newsweb (newsweb.oslobors.no) for børsmeldinger, selskapenes IR-sider, Inderes,
 
 ## A. Søndagsrapport (søndag ca. 20:00)
 
-### Neste uke (15.11)
-- Nekkar: finn verdien på USA-kontrakten og om kunden er marinen. Sjekk kursen mot toppscenarioet 19,50 kr. Over det: anbefal å vurdere salg av en del (§11).
-- Bouvet: finn eksakt faktureringsgrad for Q3 2026.
-- Kid: netto gjeld utenom IFRS 16 etter Q3.
-- Kontanter bekreftet 2 670 kr (8.11). Kjøp vurderes først ved ca. 5 000 kr.
+### Neste uke (22.11)
+- Nekkar: toppscenario 21,60 kr. Varsle (PushNotification) hvis kursen lukker over 21,60. Logg Kristines svar om Saronic-etikk i etikk.md og beslutningslogg.md.
+- Bouvet: eksakt faktureringsgrad Q3 2026. Kid: netto gjeld utenom IFRS 16 etter Q3.
+- Finn ferske kurser for Borgestad, Logistea, Kid og Europris.
 - Medistim: varsle hvis kursen går under 212 kr.
-- Hverdagssjekk: varsle Kristine (PushNotification) hvis Nekkar lukker over 19,50 kr. Det er et §11-signal, ikke et hastesalg.
 
 ### Spesialoppdrag søndag 11.10.2026 (UTFØRT, se analyser/BOUV-dypdykk.md)
 Grundig Bouvet-analyse:

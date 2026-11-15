@@ -1,8 +1,8 @@
 {
  "ticker": "NKR",
- "kurs": 18.45,
- "kursdato": "5.11.2026 (intradag)",
- "kilde": "Historikk: EBITDA 2023 109 MNOK (18,9 %), 2024 92 MNOK (14,8 %), 2025 2 MNOK (0,3 %, tap i Techano Oceanlift). Eldre toppår med EBITDA-margin rundt 30 %. Syncrolift snitt EBITDA-margin ca. 22 % over tre år før 2025. H1 2026 omsetning 259 MNOK ekskl. FiiZK. FiiZK anslått til ca. 150 MNOK i året (ikke verifisert). Oppdatert 8.11: FiiZK konsolidert fra 30.6 (eierandel ca. 86 %, trolig 100 %), omsetning Q3 175 MNOK (×4 = 700). Kontanter 176 MNOK. Aksjer ca. 107 mill. etter betaling med egne aksjer (anslag). Rekordkontrakt for Syncrolift i USA 4.11 (over 800 MNOK etter selskapets definisjon, ikke i ordrereserven på 1 120 MNOK).",
+ "kurs": 19.7,
+ "kursdato": "11.11.2026 (fra Kristine)",
+ "kilde": "Historikk: EBITDA 2023 109 MNOK (18,9 %), 2024 92 MNOK (14,8 %), 2025 2 MNOK (0,3 %, tap i Techano Oceanlift). Eldre toppår med EBITDA-margin rundt 30 %. Syncrolift snitt EBITDA-margin ca. 22 % over tre år før 2025. H1 2026 omsetning 259 MNOK ekskl. FiiZK. FiiZK anslått til ca. 150 MNOK i året (ikke verifisert). Oppdatert 8.11: FiiZK konsolidert fra 30.6 (eierandel ca. 86 %, trolig 100 %), omsetning Q3 175 MNOK (×4 = 700). Kontanter 176 MNOK. Aksjer ca. 107 mill. etter betaling med egne aksjer (anslag). Rekordkontrakt for Syncrolift i USA 4.11 (over 800 MNOK etter selskapets definisjon, ikke i ordrereserven på 1 120 MNOK). 12.11: kunden er Saronic Technologies (Port Alpha, Texas), verdi over USD 100 mill. (ca. 940 MNOK), levering 2026–2028. Omtrent 300 MNOK i året, som dobler Syncrolift-omsetningen.",
  "omsetning": 720,
  "margin_naa": 0.02,
  "skatt": 0.22,
@@ -18,13 +18,13 @@
  "sikkerhetsmargin": 0.3,
  "scenarier": {
   "Svak": {
-   "beskrivelse": "USA-kontrakten gir lav margin, og resten av Syncrolift og Techano går i null. EBIT-margin 8 %.",
+   "beskrivelse": "Kontrakten gir omsetning, men lav margin. Resten av Syncrolift og Techano er svake. EBIT-margin 8 %.",
    "vekst": [
-    0.03,
-    0.03,
-    0.03,
-    0.03,
-    0.03
+    0.15,
+    0.05,
+    0.02,
+    0.02,
+    0.02
    ],
    "terminal_vekst": 0.02,
    "margin_maal": 0.08,
@@ -32,13 +32,13 @@
    "sannsynlighet": 0.2
   },
   "Basis": {
-   "beskrivelse": "Tilbake til 2023–2024-nivå: EBIT-margin ca. 14 % (EBITDA 17–18 %). Ordrereserven gir vekst.",
+   "beskrivelse": "Saronic-kontrakten løfter omsetningen ca. 30 % i 2027. Margin tilbake til 2023–2024-nivå (EBIT ca. 14 %).",
    "vekst": [
+    0.3,
     0.15,
-    0.12,
-    0.08,
-    0.06,
-    0.05
+    0.05,
+    0.04,
+    0.04
    ],
    "terminal_vekst": 0.025,
    "margin_maal": 0.14,
@@ -46,13 +46,13 @@
    "sannsynlighet": 0.5
   },
   "Sterk": {
-   "beskrivelse": "Ny toppsyklus for Syncrolift som i de beste årene (EBITDA ca. 25–30 %). EBIT-margin 20 %.",
+   "beskrivelse": "Flere store skipsløft etter Saronic. Ny toppsyklus som i 2020–2021 (EBIT-margin 20 %).",
    "vekst": [
+    0.4,
     0.2,
-    0.16,
-    0.12,
-    0.08,
-    0.06
+    0.1,
+    0.06,
+    0.05
    ],
    "terminal_vekst": 0.03,
    "margin_maal": 0.2,

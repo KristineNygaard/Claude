@@ -26,3 +26,10 @@ Se ukesrapporter/2026-10-07-test.md for scenarier og konklusjon.
 - Kurs ca. 18,45 (5.11 intradag, +11 %).
 - Modell: omsetning 720, sannsynlighet svak/basis/sterk 20/50/30. Vektet 13,10, sterk 19,50. Kursen nær toppscenarioet.
 - Konklusjon: HOLD. Vurder salg av en del over 19,50 (§11).
+
+## 2026-11-15 Saronic-kontrakten
+- Kunde: Saronic Technologies, Port Alpha (Brownsville, Texas). Verdi over USD 100 mill. (E24: ca. 940 MNOK). 300 m, 67 000 tonn tandem-skipsløft, verdens største. Signert 11.11. Drift fra 2028.
+- Effekt: ca. 300 MNOK i året 2026–2028, omtrent dobbel Syncrolift-omsetning (315 MNOK i 2025).
+- Modell: basis vekst 30/15/5/4/4 %, sterk 40/20/10/6/5 %. Vektet 14,0, sterk 21,60, svak 6,30. Kurs 19,70 (11.11).
+- Salgsrådet fra 11.11 trukket tilbake. Ny salgsgrense 21,60 (§11).
+- Etikk: Saronic lager ubemannede overflatefartøy for amerikansk forsvar. Nekkar er ikke forsvarsprodusent og er godkjent av Kristine 7.10, men kunden er forsvarsrettet. Kristine bes ta stilling.
