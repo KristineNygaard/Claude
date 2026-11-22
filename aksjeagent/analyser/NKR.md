@@ -33,3 +33,9 @@ Se ukesrapporter/2026-10-07-test.md for scenarier og konklusjon.
 - Modell: basis vekst 30/15/5/4/4 %, sterk 40/20/10/6/5 %. Vektet 14,0, sterk 21,60, svak 6,30. Kurs 19,70 (11.11).
 - Salgsrådet fra 11.11 trukket tilbake. Ny salgsgrense 21,60 (§11).
 - Etikk: Saronic lager ubemannede overflatefartøy for amerikansk forsvar. Nekkar er ikke forsvarsprodusent og er godkjent av Kristine 7.10, men kunden er forsvarsrettet. Kristine bes ta stilling.
+
+## 2026-11-22
+- Kurs ca. 19,70 (19.11). Under toppscenario 21,60. HOLD.
+- 10.11: to ordrer på overføringssystemer for ubåter, til sammen 88 MNOK.
+- Saronic Technologies: forsvarsteknologi (ubemannede overflatefartøy, bl.a. Marauder). Port Alpha (Brownsville) skal bygge bemannede og ubemannede fartøy. Første ordre: landgangsfartøy (LCU) for US Navy. Kilde: Marine Log, Janes.
+- Etikk: kundegrunnlaget blir mer forsvarsrettet. Kristine bedt om å ta stilling på nytt.

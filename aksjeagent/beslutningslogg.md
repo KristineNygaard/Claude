@@ -6,11 +6,16 @@ Ved kjøp eller salg skal `portefolje.json` oppdateres i samme commit.
 
 ---
 
+## 2026-11-22 Ukesrapport uke 47
+- Anbefaling: ingen handling. OSEBX falt fem dager på rad (2 038 fredag). Ingen case brutt.
+- Nekkar ca. 19,70 (under toppscenario 21,60). Saronic: Port Alpha skal bygge marinefartøy (landgangsfartøy for US Navy). Nye ubåtrelaterte ordrer 88 MNOK. Etikkspørsmålet stilt på nytt.
+- Kristines valg: venter på svar.
+
 ## 2026-11-15 Ukesrapport uke 46
 - Anbefaling: ingen handling. Nekkar: Saronic Technologies-kontrakt over USD 100 mill. Toppscenario nå 21,60, kurs 19,70. Salgsråd fra 11.11 trukket tilbake.
 - Etikk: Saronic lager ubemannede fartøy for det amerikanske forsvaret. Kristine bedt om å ta stilling. Nekkar er tidligere godkjent av henne.
 - Protector 484 kr, fullt priset (ca. 10 % i året). Hold, ikke kjøp mer.
-- Kristines valg: venter på svar.
+- Kristines valg: ikke svart (ingen handling).
 
 ## 2026-11-11 Nekkar over toppscenarioet
 - Kristine: Nekkar koster 19,70 kr. Det er over toppscenarioet i DCF (19,50 kr), så §11 sier at salg av en del bør vurderes.
