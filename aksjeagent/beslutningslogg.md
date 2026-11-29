@@ -6,10 +6,16 @@ Ved kjøp eller salg skal `portefolje.json` oppdateres i samme commit.
 
 ---
 
+## 2026-11-29 Ukesrapport uke 48
+- Anbefaling: ingen handling nå. Forslag: salgsordre 215 Nekkar til 21,70 kr (rett over toppscenario 21,60). Nekkar 21,50 (27.11). Etikk: selg alt hvis forsvarskundene bryter reglene.
+- Logistea 16,14 SEK (52-ukers topp, +15 % mot GAV). Hold, ikke kjøp mer.
+- Innsidekjøp i Borgestad (24.11) og Medistim (27.11, styreleder 100 000 aksjer til 333).
+- Kristines valg: venter på svar.
+
 ## 2026-11-22 Ukesrapport uke 47
 - Anbefaling: ingen handling. OSEBX falt fem dager på rad (2 038 fredag). Ingen case brutt.
 - Nekkar ca. 19,70 (under toppscenario 21,60). Saronic: Port Alpha skal bygge marinefartøy (landgangsfartøy for US Navy). Nye ubåtrelaterte ordrer 88 MNOK. Etikkspørsmålet stilt på nytt.
-- Kristines valg: venter på svar.
+- Kristines valg: ikke svart (ingen handling).
 
 ## 2026-11-15 Ukesrapport uke 46
 - Anbefaling: ingen handling. Nekkar: Saronic Technologies-kontrakt over USD 100 mill. Toppscenario nå 21,60, kurs 19,70. Salgsråd fra 11.11 trukket tilbake.
