@@ -24,7 +24,8 @@ Newsweb (newsweb.oslobors.no) for børsmeldinger, selskapenes IR-sider, Inderes,
 
 ## A. Søndagsrapport (søndag ca. 20:00)
 
-### Neste uke (22.11)
+### Neste uke (20.12)
+- Hverdagssjekk: søk også etter Nekkar-kurs hver dag (ikke bare nyheter). Varsle hvis Nekkar lukker over 21,60 og Kristine ikke har solgt. Norges Bank 17.12.
 - Nekkar: toppscenario 21,60 kr. Varsle (PushNotification) hvis kursen lukker over 21,60. Logg Kristines svar om Saronic-etikk i etikk.md og beslutningslogg.md.
 - Bouvet: eksakt faktureringsgrad Q3 2026. Kid: netto gjeld utenom IFRS 16 etter Q3.
 - Finn ferske kurser for Borgestad, Logistea, Kid og Europris.
@@ -96,7 +97,7 @@ Rapporten leveres som en side med lenke, ikke som en lang chatmelding (Kristines
 ## B. Hverdagssjekk (mandag–fredag morgen og ettermiddag)
 
 1. Hent minnet (se over). Les `varsellogg.md` for å unngå dobbeltvarsling.
-2. Sjekk Newsweb og nyheter siste 12–16 timer for hver aksje i porteføljen. Sjekk også om en kandidat i `kandidater.md` har falt under kjøpsgrensen. I så fall: send en kort PushNotification ("Medistim er under kjøpsgrensen"), men bare én gang per kandidat per uke, og logg det i `varsellogg.md`.
+2. Sjekk Newsweb og nyheter siste 12–16 timer for hver aksje i porteføljen. Søk også etter siste sluttkurs for porteføljeaksjene og sammenlign med toppscenario og salgsnivåer i `rapport/data.json` (`nivaer.merknad`). Lukker en aksje over toppscenarioet, varsle én gang per uke. Sjekk også om en kandidat i `kandidater.md` har falt under kjøpsgrensen. I så fall: send en kort PushNotification ("Medistim er under kjøpsgrensen"), men bare én gang per kandidat per uke, og logg det i `varsellogg.md`.
 3. Hvis ingenting vesentlig: avslutt stille. Ingen melding, ingen push. Ikke commit hvis ingenting endret seg.
 4. Hvis noe vesentlig (resultatvarsel, emisjon, utbytteskutt, betydelig innsidersalg, ledelsesbytte, brutt investeringscase, kursfall > 10 % på en dag, konkurs/restrukturering, mistanke om regnskapsproblemer):
    - Gjør full salgsvurdering etter metode.md §5, inkludert hva som skjedde forrige gang noe lignende skjedde.

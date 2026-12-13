@@ -1,29 +1,29 @@
 {
- "tittel": "Ukesrapport uke 49",
- "dato": "6. desember 2026",
- "neste": "Søndag 13. desember kl. 20:00. Logistea går ex utbytte 0,05 SEK 29.12. Protector rapporterer 28. januar.",
- "status_note": "Denne uken fant jeg nesten ingen ferske sluttkurser. Protector (ca. 496 kr fra et innsidekjøp 1.12) er den eneste fra desember. Resten er fra 27.11 eller eldre og merket med rødt. Ingen ordre bygger på gamle kurser.",
- "oppsummering": "En rolig uke. Hovedindeksen steg 2,6 % til 2 127 poeng og er nær rekorden fra oktober. Den viktigste nyheten for deg er at selskapet til Protectors nestleder, Arve Ree, kjøpte 92 367 aksjer til rundt 496 kr. Det er tredje innsidekjøp på en måned og et tydelig tegn på tillit. Samtidig betyr kursen på 496 kr at Protector nå er litt over min vektede verdi, så forventet avkastning er rundt 9 % i året. Logisteas finanssjef solgte aksjer for knapt 200 000 SEK, et lite beløp. Forslaget om en salgsordre i Nekkar står fortsatt. Handler siste 3 måneder: 2 (12.10).",
+ "tittel": "Ukesrapport uke 50",
+ "dato": "13. desember 2026",
+ "neste": "Søndag 20. desember kl. 20:00. Norges Bank rentemøte torsdag 17.12. Logistea går ex utbytte 0,05 SEK 29.12. Kid oppdaterer Q4-omsetning 11.1.",
+ "status_note": "Kursene i år er hentet fra søkeresultater, ikke fra Oslo Børs sin offisielle sluttkursliste. Nekkar er fra 8.12, Protector og Logistea fra 10.12, resten fra 11.12. Borgestad-kursen er usikker og merket med rødt.",
+ "oppsummering": "En urolig uke. Hovedindeksen falt 2,7 % til 2 070 poeng, og fredag var den svakeste børsdagen siden april 2025, drevet av oljeprisen. Den viktigste nyheten for deg er Nekkar. Aksjen var 22,00 kr 4.12 og 21,90 kr 8.12, altså over toppscenarioet mitt på 21,60 kr. Det burde jeg ha fanget opp i hverdagssjekkene, men der søkte jeg bare etter nyheter og ikke etter kurs. Det er rettet. Etter salgsregelen §11 anbefaler jeg nå å selge en tredjedel av Nekkar. Protector fikk et nytt innsidekjøp: nestleder Arve Rees selskap kjøpte for 70 MNOK til ca. 529 kr. Det er et sterkt tillitssignal, men kursen gir nå bare rundt 5 % forventet avkastning i året. Et styremedlem i Logistea kjøpte også aksjer. Handler siste 3 måneder: 2 (12.10).",
  "mandag": {
-  "handling": "Ingen handling",
-  "tekst": "Hold alle aksjene. Hvis du ikke allerede har gjort det, kan du legge inn en salgsordre på 215 Nekkar-aksjer til 21,70 kr, som bare utløses over toppscenarioet. Svar gjerne på om Nekkars forsvarskunder er greit for deg, så slipper jeg å spørre igjen."
+  "handling": "Vurder salg: 215 Nekkar",
+  "tekst": "Legg inn en salgsordre på 215 Nekkar-aksjer (en tredjedel) med kursgrense 21,70 kr, gyldig ut uken. Den utløses bare hvis kursen fortsatt er over toppscenarioet. Du sitter igjen med 431 aksjer og får ca. 4 670 kr, slik at kontantene blir ca. 7 300 kr. Hold resten av porteføljen. Svar gjerne også på om Nekkars forsvarskunder er greit for deg."
  },
- "valg_forrige_uke": "Ikke svart på rapporten 29.11, salgsordreforslaget i Nekkar eller etikkspørsmålet.",
+ "valg_forrige_uke": "Ikke svart på rapporten 6.12, salgsordreforslaget i Nekkar eller etikkspørsmålet.",
  "aksjer": [
   {
    "id": "NKR",
    "navn": "Nekkar",
    "type": "eier",
-   "anbefaling": "HOLD",
-   "anbefaling_tekst": "Hold, men legg gjerne inn en salgsordre på 215 aksjer til 21,70 kr. Kursen er bare ti øre under toppscenarioet på 21,60 kr.",
-   "kurs": 21.5,
+   "anbefaling": "VURDER SALG",
+   "anbefaling_tekst": "Vurder salg av en tredjedel. Kursen 21,90 kr er over toppscenarioet på 21,60 kr. Selg 215 aksjer med grense 21,70 kr, og hold resten.",
+   "kurs": 21.9,
    "valuta": "NOK",
-   "kursdato": "27.11.2026 (sannsynlig) (gammel)",
+   "kursdato": "8.12.2026",
    "antall": 646,
    "gav": 10.33,
-   "forv_avk": -12,
+   "forv_avk": -13,
    "horisont": "2 år",
-   "kort": "Nekkar har oppgitt at Syncrolift skal levere verdens største skipsløft, 300 meter langt, til Saronic Technologies i Brownsville, Texas. Kontrakten er verdt over 100 millioner dollar, rundt 940 MNOK, og leveres fram til 2028. Det er omtrent tre ganger det Syncrolift omsatte i 2025. Jeg har lagt inn 30 % omsetningsvekst i 2027 i basisscenarioet. Vektet verdi stiger til 14 kr og toppscenarioet til 21,60 kr. Analytikerne har kursmål 22–25 kr. Etikk: Saronic lager ubemannede marinefartøy, og Port Alpha skal bygge landgangsfartøy for den amerikanske marinen. Nekkar har i tillegg fått ubåtrelaterte ordrer. Nekkar lager ikke våpen, men en økende del av kundene er forsvar. Du godkjente Nekkar 7.10, men bør ta stilling på nytt med denne informasjonen.",
+   "kort": "Kursen har ligget over toppscenarioet på 21,60 kr siden starten av desember (22,00 kr 4.12 og 21,90 kr 8.12). Toppscenarioet forutsetter at Syncrolift får flere store skipsløft og at driftsmarginen når 20 %, nesten like høyt som i rekordåret 2021. I Q3 var driftsresultatet før avskrivninger nær null. Kursen priser altså inn det beste utfallet før det har vist seg i regnskapet. Vektet verdi er 14 kr, og forventet avkastning er negativ. Analytikerne (Pareto 23 kr) er mer optimistiske enn meg, og derfor anbefaler jeg å selge bare en tredjedel. Gevinsten på hele posisjonen er ca. 7 500 kr (+112 %), og salg i ASK utløser ingen skatt.",
    "nivaer": {
     "kjop_under": 9.8,
     "hold_over": 14.0,
@@ -138,9 +138,10 @@
     ]
    },
    "nytt": [
-    "Ingen nye kontrakter. Siste kjente kurs 21,50 kr (27.11)",
-    "Tilbakekjøp fortsetter: totalt 1,57 mill. aksjer til snitt 15,63 kr",
-    "Forslag: salgsordre 215 aksjer til 21,70 kr"
+    "Ingen nye børsmeldinger 6.–13.12",
+    "Kurs 22,00 kr (4.12) og 21,90 kr (8.12), over toppscenarioet 21,60",
+    "Tilbakekjøp: 75 000 aksjer til snitt 20,72 kr i uke 48. Selskapet eier 5,74 % av egne aksjer",
+    "Pareto kursmål 23 kr (kjøp)"
    ],
    "risiko": [
     "Kundene er i økende grad forsvarsrettet (Saronic, marineskipsløft, ubåtsystemer). Du må vurdere om det bryter etikkreglene dine",
@@ -148,6 +149,14 @@
     "Én kunde utgjør en stor del av ordreboken"
    ],
    "kilder": [
+    [
+     "Tilbakekjøp uke 48",
+     "https://www.inderes.fi/en/releases/nkr-transactions-carried-out-under-the-buy-back-program-160"
+    ],
+    [
+     "Kurs (6ix)",
+     "https://6ix.com/stock/lse-0mqc/nekkar-asa-1"
+    ],
     [
      "Saronic-kontrakten",
      "https://www.inderes.fi/en/releases/nkr-saronic-selects-syncrolift-to-design-and-supply-the-worlds-largest-shiplift-for-port-alpha"
@@ -177,20 +186,20 @@
     "score": 1,
     "tekst": "Intellilift (automatisering av borerigger) selges som SaaS, og antall rigger økte fra 2 til 5. Digitalisering er en mulighet, ikke en trussel."
    },
-   "kurs_gammel": true
+   "kurs_gammel": false
   },
   {
    "id": "LOGI",
    "navn": "Logistea B",
    "type": "eier",
    "anbefaling": "HOLD",
-   "anbefaling_tekst": "Hold. Kursen har steget til 16,14 SEK, høyeste på ett år, og ligger nå på den vektede NAV-verdien. Ikke kjøp mer.",
-   "kurs": 16.14,
+   "anbefaling_tekst": "Hold. Kursen 16,46 SEK er litt over vektet NAV-verdi (16,00). Et styremedlem kjøpte aksjer til 16,52 SEK. Ikke kjøp mer.",
+   "kurs": 16.46,
    "valuta": "SEK",
-   "kursdato": "27.11.2026 (gammel)",
+   "kursdato": "10.12.2026",
    "antall": 1657,
    "gav": 13.99,
-   "forv_avk": 10,
+   "forv_avk": 9,
    "horisont": "2 år",
    "kort": "Driften vokser godt, men aksjen handles 32 % under verdien av eiendommene. Kursfallet skyldes renter og stemning, ikke svakere drift. En del av tapet ditt kommer fra svakere SEK mot NOK.",
    "nivaer": {
@@ -306,8 +315,9 @@
     ]
    },
    "nytt": [
-    "25.11: finanssjef Philip Löfgren solgte aksjer for 199 700 SEK til 15,60. Eier fortsatt 945 587 aksjer",
-    "Ex utbytte 0,05 SEK 29.12. Årsrapport 12.2.2027"
+    "Styremedlem Mia Arnhult kjøpte 88 065 B-aksjer til 16,52 SEK (8.12)",
+    "Tilbakekjøp av tegningsretter mot nye B-aksjer, liten utvanning",
+    "Kvartalsutbytte 0,05 SEK, ex-dato 29.12"
    ],
    "risiko": [
     "Belåningsgraden har steget til 52 %",
@@ -315,6 +325,14 @@
     "SEK mot NOK"
    ],
    "kilder": [
+    [
+     "Innsidehandel",
+     "https://insiders-trades.com/company/logistea-ab-3e0139/"
+    ],
+    [
+     "Meldinger (MFN)",
+     "https://mfn.se/all/a/logistea-ab"
+    ],
     [
      "Logistea Q3 2026",
      "https://www.inderes.fi/en/releases/logistea-published-interim-report-for-the-third-quarter-2026"
@@ -332,20 +350,20 @@
     "score": 1,
     "tekst": "Netthandel og digitale forsyningskjeder øker behovet for moderne lager. AI påvirker leietakerne mer enn eiendommene."
    },
-   "kurs_gammel": true
+   "kurs_gammel": false
   },
   {
    "id": "PROT",
    "navn": "Protector Forsikring",
    "type": "eier",
    "anbefaling": "HOLD",
-   "anbefaling_tekst": "Hold. Tre innsidekjøp på en måned er et godt tegn, men kursen på ca. 496 kr er litt over vektet verdi (487 kr). Forventet avkastning ca. 9 % i året. Ikke kjøp mer.",
-   "kurs": 496,
+   "anbefaling_tekst": "Hold. Nytt stort innsidekjøp til ca. 529 kr, men kursen er nå ca. 8 % over vektet verdi (487 kr). Forventet avkastning ca. 5 % i året. Ikke kjøp mer.",
+   "kurs": 527.5,
    "valuta": "NOK",
-   "kursdato": "1.12.2026 (innsidekjøp, ikke sluttkurs)",
+   "kursdato": "10.12.2026 (11.12 ca. 515 kr midt på dagen)",
    "antall": 18,
    "gav": 455.01,
-   "forv_avk": 9,
+   "forv_avk": 5,
    "horisont": "2 år",
    "kort": "Forrige uke anslo jeg bokført verdi til 92 kr. Den riktige verdien er 100,50 kr per aksje (30.9), og egenkapitalavkastningen har vært mellom 32 og 44 % hvert år fra 2020 til 2025. Det gjør P/B-modellen mer positiv: vektet verdi er nå ca. 487 kr, mot kursen på 448 kr. Formelen din gir ca. 13 % i året. Analytikerne har kursmål rundt 537 kr. Svakheten er at 2018–2019 viste at lønnsomheten kan falle mot null i dårlige år.",
    "nivaer": {
@@ -473,9 +491,9 @@
     ]
    },
    "nytt": [
-    "1.12: AWC AS (nestleder Arve Ree) kjøpte 92 367 aksjer til 496,03 kr og eier nå 18,5 mill. aksjer",
-    "Tredje innsidekjøp siden 5.11",
-    "Q4-rapport 28.1.2027"
+    "8.12: AWC AS (nestleder Arve Ree) kjøpte 132 500 aksjer til snitt 528,89 kr, ca. 70 MNOK",
+    "Fjerde innsidekjøp på en måned",
+    "Q4 legges fram 28.1.2027"
    ],
    "risiko": [
     "Fornyelsesgraden faller når selskapet sier nei til dårlige kontrakter",
@@ -484,6 +502,10 @@
     "2018–19 viser at combined ratio kan gå over 100 %"
    ],
    "kilder": [
+    [
+     "Finansavisen: kjøper for 70 mill.",
+     "https://www.finansavisen.no/finans/2026/12/08/8401899/kjoper-aksjer-for-70-millioner-i-protector"
+    ],
     [
      "Protector Q3 2026",
      "https://investor.protectorforsikring.no/pressreleases/q3-2026-cr-827-earnings-per-share-nok-102-dividend-nok-500-per-share-mviclalu"
@@ -504,20 +526,21 @@
    "ai": {
     "score": 1,
     "tekst": "AI kan gi bedre prising og billigere skadebehandling. Protector har allerede lavest kostnader, så forspranget kan øke. Risiko: konkurrenter tar igjen kostnadsforspranget."
-   }
+   },
+   "kurs_gammel": false
   },
   {
    "id": "BOR",
    "navn": "Borgestad",
    "type": "eier",
    "anbefaling": "HOLD",
-   "anbefaling_tekst": "Hold. Q3 var solid, og du får 1,50 kr per aksje i utbytte (747 kr). Kursen faller med ca. 1,50 kr på ex-datoen 3.11. Det er ikke et tap.",
-   "kurs": 16.15,
+   "anbefaling_tekst": "Hold. Ingen nyheter. Kursen er usikker denne uken, og ingen ordre bygger på den.",
+   "kurs": 15.6,
    "valuta": "NOK",
-   "kursdato": "november 2026 (udatert, gammel)",
+   "kursdato": "11.12.2026 (usikker)",
    "antall": 498,
    "gav": 16.24,
-   "forv_avk": 11,
+   "forv_avk": 12,
    "horisont": "2 år",
    "kort": "Borgestad har levert det Bjuv-salget lovet. Resultat før skatt i Q3 ble 48,1 MNOK, Höganäs Borgestad økte driftsresultatet til 56,3 MNOK (49,6), og Agora Bytom holdt EBITDA stabilt på 10,8 MNOK. Styret deler ut 1,50 kr per aksje, rundt 9 % av kursen. Det viser at kontantene fra Bjuv går tilbake til aksjonærene. Etter utbyttet er sum av delene ca. 17,20 kr per aksje.",
    "nivaer": {
@@ -641,7 +664,7 @@
     ]
    },
    "nytt": [
-    "Ingen nye børsmeldinger. Neste rapport 24.2.2027"
+    "Ingen nye børsmeldinger 6.–13.12"
    ],
    "risiko": [
     "Svak industrietterspørsel i Norden",
@@ -691,13 +714,13 @@
    "navn": "Bouvet",
    "type": "kandidat",
    "anbefaling": "FØLG MED",
-   "anbefaling_tekst": "Følg med. Q3 var svakt med driftsmargin på 9,3 %. Kjøp bare under 42,30 kr.",
-   "kurs": 50.1,
+   "anbefaling_tekst": "Følg med. Ingen nyheter. Kjøp bare under 42,40 kr.",
+   "kurs": 50.6,
    "valuta": "NOK",
-   "kursdato": "26.11.2026 (gammel)",
+   "kursdato": "11.12.2026",
    "antall": null,
    "gav": null,
-   "forv_avk": 12,
+   "forv_avk": 11,
    "horisont": "3 år",
    "kort": "Bouvet hadde omsetning på 865 MNOK i Q3, omtrent som i fjor, men driftsresultatet falt 12 % til 80,5 MNOK fordi lønnskostnadene steg mer enn prisene. Faktureringsgraden skal ha vært omtrent uendret fra i fjor, men jeg fant ikke det nøyaktige tallet. Antall ansatte økte til 2 431, og ledelsen peker på økt AI-bruk og nye kontrakter. Aksjen falt 7 % på rapporten. Jeg har senket dagens margin i modellen fra 12,2 til 11,5 %. Vektet verdi er fortsatt ca. 56 kr, så kjøpsgrensen er nesten uendret.",
    "nivaer": {
@@ -822,8 +845,7 @@
     ]
    },
    "nytt": [
-    "Kurs 50,10 kr 26.11",
-    "ABG oppgraderte til kjøp med kursmål 65 kr. Pareto hold, 52"
+    "Ingen nye børsmeldinger 6.–13.12"
    ],
    "risiko": [
     "AI kan presse prisen på konsulenttimer",
@@ -894,20 +916,20 @@
      "To kvartaler på rad med fall i omsetningen over 5 %, EBIT-margin under 10 %, større nedbemanning eller kutt i utbyttet. Q3-rapporten 4. november er neste test."
     ]
    ],
-   "kurs_gammel": true
+   "kurs_gammel": false
   },
   {
    "id": "MEDI",
    "navn": "Medistim",
    "type": "kandidat",
    "anbefaling": "FØLG MED",
-   "anbefaling_tekst": "For dyr etter kurshoppet. Kjøp under 212 kr (DCF med 20 % sikkerhetsmargin). Formelen din gir ca. 17 % i året, men DCF-modellen gir en verdi på 265 kr.",
-   "kurs": 333,
+   "anbefaling_tekst": "For dyr. Falt ca. 4 % denne uken uten nyheter. Kjøp under 212 kr.",
+   "kurs": 340,
    "valuta": "NOK",
-   "kursdato": "27.11.2026 (fra innsidekjøp) (gammel)",
+   "kursdato": "11.12.2026",
    "antall": null,
    "gav": null,
-   "forv_avk": 17,
+   "forv_avk": 16,
    "horisont": "3 år",
    "kort": "Q3 var svært sterkt. Omsetningen økte 31,5 % i lokal valuta, Amerika vokste 52 %, og driftsmarginen steg til 30,1 % til tross for amerikansk toll. Selskapet innfører kvartalsvis utbytte. Aksjen steg 7 % til 300 kr. Selskapet blir bedre, men prisen har steget mer enn verdien. Omvendt DCF viser at kursen priser inn ca. 13 % årlig vekst i ti år, som er mer enn snittet på 11 % siden 2015.",
    "nivaer": {
@@ -1023,8 +1045,7 @@
     ]
    },
    "nytt": [
-    "27.11: styreleder Øyvin Brøymer kjøpte 100 000 aksjer til 333 kr via Intertrade Shipping",
-    "Kjøpsgrensen vår er fortsatt 212 kr"
+    "Ingen nye børsmeldinger 6.–13.12"
    ],
    "risiko": [
     "Høy prising gir lite rom for skuffelser",
@@ -1049,7 +1070,7 @@
     "score": 1,
     "tekst": "Fysisk måleutstyr brukt under operasjoner er vanskelig å erstatte med AI. AI-assistert bildeanalyse kan gjøre produktene bedre."
    },
-   "kurs_gammel": true
+   "kurs_gammel": false
   },
   {
    "type": "kandidat",
@@ -1060,10 +1081,10 @@
    "id": "KID",
    "navn": "Kid ASA",
    "anbefaling": "FØLG MED",
-   "kurs": 145.8,
-   "kursdato": "19.11.2026 (gammel)",
-   "forv_avk": 6,
-   "anbefaling_tekst": "Følg med. Q3 var sterkt, men kursen gir fortsatt bare ca. 8 % i året. Kjøp under 97 kr.",
+   "kurs": 153.8,
+   "kursdato": "11.12.2026",
+   "forv_avk": 5,
+   "anbefaling_tekst": "Følg med. Kursen er nær årshøyden og gir bare ca. 5 % i året. Kjøp under 97 kr.",
    "kort": "Kid driver 161 interiørbutikker i Norge og 134 Hemtex-butikker i Sverige. Hemtex ble kjøpt billig i 2019 og har blitt lønnsomt. Omsetningen er tredoblet siden 2017, og Q3 2026 viste 15 % vekst. Svakheten er balansen: gjelden utenom leieavtaler har økt fra 263 til rundt 1 000 MNOK på 15 måneder, samtidig som utbyttet er nær hele resultatet. Med P/E rundt 21 betaler markedet allerede for en bedring.",
    "nivaer": {
     "kjop_under": 97,
@@ -1190,8 +1211,7 @@
     ]
    },
    "nytt": [
-    "Kurs ca. 152,60 kr 30.11 (ikke bekreftet)",
-    "Ingen nye børsmeldinger"
+    "Ingen nye børsmeldinger 6.–13.12"
    ],
    "risiko": [
     "Økende gjeld og høyt utbytte",
@@ -1220,7 +1240,7 @@
     "score": 0,
     "tekst": "AI kan forbedre innkjøp, lager og markedsføring, men gir ikke et varig fortrinn. Fysisk butikkhandel med tekstiler påvirkes lite."
    },
-   "kurs_gammel": true
+   "kurs_gammel": false
   },
   {
    "type": "kandidat",
@@ -1231,10 +1251,10 @@
    "id": "EPR",
    "navn": "Europris",
    "anbefaling": "FØLG MED",
-   "kurs": 82.4,
-   "kursdato": "25.11.2026 (gammel)",
-   "forv_avk": 10,
-   "anbefaling_tekst": "Følg med. Q3 skuffet, og aksjen falt til 79,60 kr, laveste på ett år. Den gir fortsatt bare ca. 10 % i året. Kjøp under 60 kr.",
+   "kurs": 84.5,
+   "kursdato": "11.12.2026",
+   "forv_avk": 9,
+   "anbefaling_tekst": "Følg med. Ingen nyheter. Gir ca. 9 % i året. Kjøp under 60 kr.",
    "kort": "Europris har 64 % av markedet for lavprisvarehus i Norge og har tjent penger hvert år siden børsnoteringen i 2015. Problemet er ÖoB, den svenske kjeden som ble heleid i 2024. Den taper rundt 200 MNOK i året, og driftsmarginen i konsernet har falt fra 17,5 % i 2021 til 8,9 % i 2025. Hvis ÖoB når målet om 5 % margin innen 2028, kan resultatet per aksje stige med rundt 2 kr. Det er en reell mulighet, men den er ikke bevist.",
    "nivaer": {
     "kjop_under": 60,
@@ -1361,8 +1381,7 @@
     ]
    },
    "nytt": [
-    "Kurs 82,40 kr",
-    "Ny butikk i Rørvik, nå 291 butikker"
+    "Ingen nye børsmeldinger 6.–13.12"
    ],
    "risiko": [
     "ÖoB-snuoperasjonen kan ta lengre tid",
@@ -1387,11 +1406,12 @@
     "score": 0,
     "tekst": "AI kan gi bedre prising og lagerstyring. Lavprishandel med fysiske varer er lite utsatt for AI, men nettaktører som Temu bruker AI aggressivt."
    },
-   "kurs_gammel": true
+   "kurs_gammel": false
   }
  ],
  "screening": [
-  "Ingen nye kandidater. Børsen er nær rekord, og alle kandidater er over kjøpsgrensene.",
-  "Kontantene på 2 670 kr spares til ca. 5 000 kr. Ved et børsfall er Bouvet (grense 42,30) og Europris (60) nærmest."
+  "Ingen nye kandidater. Fallet fredag var bredt og drevet av olje, og ingen kvalitetsselskaper kom under kjøpsgrensene.",
+  "Medistim falt mest blant kandidatene (ca. 4 % til 340 kr) uten nyheter, men er fortsatt langt over kjøpsgrensen på 212 kr.",
+  "Hvis du selger Nekkar, har du ca. 7 300 kr og er over grensen på 5 000 kr. Da venter vi på at Bouvet (grense 42,40) eller Europris (60) blir billige nok. Ingen kjøp nå."
  ]
 }
