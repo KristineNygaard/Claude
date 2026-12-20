@@ -6,12 +6,17 @@ Ved kjøp eller salg skal `portefolje.json` oppdateres i samme commit.
 
 ---
 
+## 2026-12-20 Ukesrapport uke 51
+- Anbefaling: salgsforslaget står. Selg 215 Nekkar med grense 21,70 kr. Nekkar 22,50 (18.12), over toppscenario 21,60. Resten hold.
+- Protector 514,50: to ledersalg 16.12 (ca. 9 MNOK) mot nestleders kjøp over 100 MNOK. Hold. Norges Bank holdt renten på 4,50 % med signal om mulig heving. OSEBX 2 103 (+1,6 %).
+- Kristines valg: venter på svar.
+
 ## 2026-12-13 Ukesrapport uke 50
 - Anbefaling: vurder salg av 215 Nekkar (en tredjedel), salgsordre med grense 21,70 kr ut uken. Nekkar 22,00 (4.12) og 21,90 (8.12), over toppscenario 21,60. Resten hold.
 - Protector: nytt innsidekjøp 8.12 (AWC 132 500 aksjer til 528,89, ca. 70 MNOK). Kurs 527,50 (10.12), ca. 5 % forventet. Hold, ikke kjøp mer.
 - Logistea: styremedlem kjøpte 88 065 B-aksjer til 16,52 SEK. OSEBX 2 070 (−2,7 %).
 - Svikt: hverdagssjekkene fanget ikke at Nekkar lukket over 21,60 i uke 49, fordi de bare søkte nyheter. Kurssjekk for Nekkar lagt inn i del B.
-- Kristines valg: venter på svar.
+- Kristines valg: ikke svart (ingen handling).
 
 ## 2026-12-06 Ukesrapport uke 49
 - Anbefaling: ingen handling. Salgsordreforslag i Nekkar (215 til 21,70) står. Protector innsidekjøp 1.12 (AWC 92 367 aksjer til 496). Protector ca. 9 % forventet, hold, ikke kjøp mer.

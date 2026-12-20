@@ -24,8 +24,8 @@ Newsweb (newsweb.oslobors.no) for børsmeldinger, selskapenes IR-sider, Inderes,
 
 ## A. Søndagsrapport (søndag ca. 20:00)
 
-### Neste uke (20.12)
-- Hverdagssjekk: søk også etter Nekkar-kurs hver dag (ikke bare nyheter). Varsle hvis Nekkar lukker over 21,60 og Kristine ikke har solgt. Norges Bank 17.12.
+### Neste uke (27.12)
+- Hverdagssjekk: søk også etter Nekkar-kurs hver dag (ikke bare nyheter). Varsle hvis Nekkar lukker over 21,60 og Kristine ikke har solgt. Logistea ex utbytte 29.12. Tomra følges (falt 41 % i år, P/E 23–28).
 - Nekkar: toppscenario 21,60 kr. Varsle (PushNotification) hvis kursen lukker over 21,60. Logg Kristines svar om Saronic-etikk i etikk.md og beslutningslogg.md.
 - Bouvet: eksakt faktureringsgrad Q3 2026. Kid: netto gjeld utenom IFRS 16 etter Q3.
 - Finn ferske kurser for Borgestad, Logistea, Kid og Europris.
