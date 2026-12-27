@@ -6,10 +6,15 @@ Ved kjøp eller salg skal `portefolje.json` oppdateres i samme commit.
 
 ---
 
+## 2026-12-27 Ukesrapport uke 52
+- Anbefaling: salgsforslaget står for tredje uke. Selg 215 Nekkar med grense 21,70. Nekkar ca. 23,50 (23.12, én kilde), 9 % over toppscenario 21,60. Resten hold.
+- Protector 529 (ca. 5 % forventet), Bouvet 56. OSEBX 2 155 (+2,5 %). Ingen børsmeldinger i porteføljen.
+- Kristines valg: venter på svar.
+
 ## 2026-12-20 Ukesrapport uke 51
 - Anbefaling: salgsforslaget står. Selg 215 Nekkar med grense 21,70 kr. Nekkar 22,50 (18.12), over toppscenario 21,60. Resten hold.
 - Protector 514,50: to ledersalg 16.12 (ca. 9 MNOK) mot nestleders kjøp over 100 MNOK. Hold. Norges Bank holdt renten på 4,50 % med signal om mulig heving. OSEBX 2 103 (+1,6 %).
-- Kristines valg: venter på svar.
+- Kristines valg: ikke svart (ingen handling).
 
 ## 2026-12-13 Ukesrapport uke 50
 - Anbefaling: vurder salg av 215 Nekkar (en tredjedel), salgsordre med grense 21,70 kr ut uken. Nekkar 22,00 (4.12) og 21,90 (8.12), over toppscenario 21,60. Resten hold.
