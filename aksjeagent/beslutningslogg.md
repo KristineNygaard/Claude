@@ -9,7 +9,7 @@ Ved kjøp eller salg skal `portefolje.json` oppdateres i samme commit.
 ## 2026-12-28 Handel: Logistea solgt
 - Kristine solgte hele beholdningen, 1 657 Logistea B, til 17,38 SEK (ca. 28 800 SEK brutto). Gevinst ca. 5 600 SEK (+24 % mot GAV 13,99), målt i SEK.
 - Min anbefaling var hold (kurs litt over vektet NAV 16,00, forventet ca. 8 % i året). Salget er forsvarlig: kursen var 9 % over vektet NAV og forventet avkastning under kravet på 15 %. Hun går glipp av utbyttet 0,05 SEK (ex 29.12).
-- Kontanter nå ca. 30 000 NOK (anslag, SEK/NOK ca. 0,95). Venter på eksakt beløp.
+- Kontanter bekreftet: 28 855 kr. Netto fra salget ca. 26 185 kr.
 - Nekkar-salgsforslaget (215 til 21,70) står fortsatt. Ikke opplyst om det er gjennomført.
 
 ## 2026-12-27 Ukesrapport uke 52

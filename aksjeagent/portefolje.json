@@ -1,7 +1,7 @@
 {
  "konto": "Aksjesparekonto (ASK)",
  "sist_oppdatert": "2026-12-28",
- "kilde": "Kristine 28.12.2026: solgte hele Logistea-beholdningen til 17,38 SEK",
+ "kilde": "Kristine 28.12.2026: solgte hele Logistea-beholdningen til 17,38 SEK, kontanter 28 855 kr",
  "planlagt_holdetid_eksisterende": "1-2 år",
  "investeringshorisont_nye_kjop": "2-3 år",
  "avkastningskrav_aarlig": [
@@ -9,7 +9,7 @@
   0.2
  ],
  "nytt_kapital_per_maaned_nok": 2000,
- "kontantbeholdning_nok": 30029.0,
+ "kontantbeholdning_nok": 28855.0,
  "beholdning": [
   {
    "navn": "Borgestad",
@@ -69,10 +69,9 @@
    "valuta": "SEK",
    "brutto_sek": 28798.66,
    "gevinst_sek": 5617.23,
-   "netto_nok_estimat": 27359,
-   "merknad": "Hele beholdningen. NOK-beløp er anslag (SEK/NOK ca. 0,95), venter på bekreftelse fra Kristine."
+   "merknad": "Hele beholdningen. Netto 26 185 NOK (kontanter 28 855 minus 2 670 før salget).",
+   "netto_nok": 26185
   }
  ],
- "ventende_ordrer": [],
- "kontant_merknad": "Anslag etter Logistea-salget 28.12.2026. Bekreft faktisk beløp."
+ "ventende_ordrer": []
 }
