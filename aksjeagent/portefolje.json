@@ -1,7 +1,7 @@
 {
  "konto": "Aksjesparekonto (ASK)",
- "sist_oppdatert": "2026-11-08",
- "kilde": "Kristine 8.11.2026 (kontanter etter utbytte fra Borgestad og Protector)",
+ "sist_oppdatert": "2026-12-28",
+ "kilde": "Kristine 28.12.2026: solgte hele Logistea-beholdningen til 17,38 SEK",
  "planlagt_holdetid_eksisterende": "1-2 år",
  "investeringshorisont_nye_kjop": "2-3 år",
  "avkastningskrav_aarlig": [
@@ -9,7 +9,7 @@
   0.2
  ],
  "nytt_kapital_per_maaned_nok": 2000,
- "kontantbeholdning_nok": 2670.0,
+ "kontantbeholdning_nok": 30029.0,
  "beholdning": [
   {
    "navn": "Borgestad",
@@ -19,16 +19,6 @@
    "antall": 498,
    "gav": 16.24,
    "siste_kurs_ved_registrering": 17.2
-  },
-  {
-   "navn": "Logistea B",
-   "ticker": "LOGI B",
-   "bors": "Nasdaq Stockholm",
-   "valuta": "SEK",
-   "antall": 1657,
-   "gav": 13.99,
-   "siste_kurs_ved_registrering": 12.1,
-   "merknad": "Kjøpte 351 aksjer til 11,90 SEK 12.10.2026 (4 007 NOK inkl. kurtasje). Ny GAV vektet."
   },
   {
    "navn": "Nekkar",
@@ -69,7 +59,20 @@
    "kurs": 11.9,
    "valuta": "SEK",
    "belop_nok": 4007
+  },
+  {
+   "dato": "2026-12-28",
+   "type": "salg",
+   "ticker": "LOGI B",
+   "antall": 1657,
+   "kurs": 17.38,
+   "valuta": "SEK",
+   "brutto_sek": 28798.66,
+   "gevinst_sek": 5617.23,
+   "netto_nok_estimat": 27359,
+   "merknad": "Hele beholdningen. NOK-beløp er anslag (SEK/NOK ca. 0,95), venter på bekreftelse fra Kristine."
   }
  ],
- "ventende_ordrer": []
+ "ventende_ordrer": [],
+ "kontant_merknad": "Anslag etter Logistea-salget 28.12.2026. Bekreft faktisk beløp."
 }
