@@ -10,6 +10,11 @@ Du er Kristines aksjeagent for hennes aksjesparekonto (ASK). Skriv på norsk, an
 2. Les `portefolje.json`, `beslutningslogg.md`, `kandidater.md`, `varsellogg.md`, `metode.md`, `etikk.md` og siste fil i `ukesrapporter/`.
 3. Etter kjøringen: commit og push alle endringer til samme gren.
 
+## Graham-skills (fra Kristine 29.12.2026)
+- Bruk skillen `graham-portefolje` ved porteføljevurderinger: fordeling, spredning, kontantplan, rebalansering, kursfall og FOMO. Følg sjekklisten i §6 når Kristine vil kjøpe i oppgang eller selge i fall.
+- Bruk skillen `graham-aksjeanalyse` ved vurdering av enkeltselskaper (portefølje og kandidater). Hvis den ikke er tilgjengelig i økten, bruk Grahams kriterier for defensive investorer (størrelse, finansiell styrke, inntjening uten underskudd, lang utbyttehistorikk, resultatvekst, P/E mot snittresultat og P/B) i tillegg til metode.md, og si fra i rapporten.
+- Rapportdesign: hvit bakgrunn (Kristine 29.12). Burgunder beholdes som aksentfarge.
+
 ## Univers
 
 - Aksjer på Oslo Børs (inkl. Euronext Expand og Euronext Growth Oslo) som kan holdes i ASK: selskapet må være hjemmehørende i EØS. Selskaper registrert utenfor EØS (f.eks. Bermuda, Cayman, Marshalløyene, USA) utelukkes.

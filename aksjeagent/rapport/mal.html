@@ -5,17 +5,14 @@
 <style>
 /* Layout: et ukentlig aksjebrev. Forside med ingress og mandagsråd, så én aksje per side med illustrasjon, nivåer og bevis. */
 :root{
-  --bg:#EFE5D8; --paper:#F7F0E6; --ink:#2B1D1F; --muted:#7A6A64; --line:#DDCFBF; --wine:#7A2E3B; --wine-soft:#E9D3D2;
+  --bg:#FFFFFF; --paper:#FFFFFF; --ink:#2B1D1F; --muted:#7A6A64; --line:#E6DCD2; --wine:#7A2E3B; --wine-soft:#E9D3D2;
   --buy:#5E7550; --hold:#A07A3C; --sell:#A5443D; --watch:#6B7380;
   --buy-bg:#E2E6D6; --hold-bg:#EFE3CC; --sell-bg:#F0D9D5; --watch-bg:#E3E2E0;
   --f-display:"Fraunces",Georgia,"Times New Roman",serif;
   --f-body:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-data:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:light;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#1D1517; --paper:#271D1F; --ink:#EEE3D6; --muted:#B3A398; --line:#3D2F30; --wine:#DFA2AA; --wine-soft:#3F2529;
-  --buy:#A3B98F; --hold:#D7B374; --sell:#E28F86; --watch:#AEB5BF;
-  --buy-bg:#2B3226; --hold-bg:#3A2F1D; --sell-bg:#3E2422; --watch-bg:#2E2D2E; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#1D1517; --paper:#271D1F; --ink:#EEE3D6; --muted:#B3A398; --line:#3D2F30; --wine:#DFA2AA; --wine-soft:#3F2529;
   --buy:#A3B98F; --hold:#D7B374; --sell:#E28F86; --watch:#AEB5BF;
@@ -113,7 +110,7 @@ a{color:var(--wine)}
 .sens td.lo{background:var(--sell-bg);color:var(--sell)}
 .sens td.mid{outline:2px solid var(--wine);outline-offset:-2px;font-weight:600}
 .aiscale{display:flex;gap:4px;margin:6px 0 10px}
-.aiscale span{flex:1;text-align:center;font-family:var(--f-data);font-size:12px;padding:4px 0;border-radius:999px;background:var(--bg);color:var(--muted)}
+.aiscale span{flex:1;text-align:center;font-family:var(--f-data);font-size:12px;padding:4px 0;border-radius:999px;background:var(--wine-soft);color:var(--muted)}
 .aiscale span.on{background:var(--wine);color:var(--paper)}
 @media (prefers-reduced-motion:no-preference){section.view{animation:fade .25s ease-out}@keyframes fade{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:none}}}
 </style>
