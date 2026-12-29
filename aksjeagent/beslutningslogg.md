@@ -6,6 +6,9 @@ Ved kjøp eller salg skal `portefolje.json` oppdateres i samme commit.
 
 ---
 
+## 29.12.2026: Egen rapport, AI og tech etter Graham
+Kristine ba om en rapport om Commvault, Anthropic, Nvidia, Google og lignende. Vurdert: Microsoft, Nvidia, ASML, Alphabet, Meta, Commvault, Anthropic. Ingen består Grahams test (best: Microsoft 5 av 7). Konklusjon: ingen kjøp nå. Bare ASML kan eies på ASK. Anthropic: interessekonflikt opplyst. Lenke: https://claude.ai/artifact/3MbgtDcbAEMZuee3QDrmLB (slug 1312879c-d882-4c77-bee8-a8bbad792450). Filer i rapport_tech/.
+
 ## 2026-12-28 Handel: Logistea solgt
 - Kristine solgte hele beholdningen, 1 657 Logistea B, til 17,38 SEK (ca. 28 800 SEK brutto). Gevinst ca. 5 600 SEK (+24 % mot GAV 13,99), målt i SEK.
 - Min anbefaling var hold (kurs litt over vektet NAV 16,00, forventet ca. 8 % i året). Salget er forsvarlig: kursen var 9 % over vektet NAV og forventet avkastning under kravet på 15 %. Hun går glipp av utbyttet 0,05 SEK (ex 29.12).

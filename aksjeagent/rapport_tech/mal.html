@@ -1,0 +1,258 @@
+<title>AI og tech etter Graham</title><meta name="claude:search" content="En norsk analyserapport som vurderer store AI- og teknologiselskaper etter Benjamin Grahams kriterier for defensive investorer. Hvert selskap har en egen side med kurs, nøkkeltall, Graham-test, risiko og konklusjon. Hvit side med burgunder aksent, i stil med et aksjebrev.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: et ukentlig aksjebrev. Forside med ingress og mandagsråd, så én aksje per side med illustrasjon, nivåer og bevis. */
+:root{
+  --bg:#FFFFFF; --paper:#FFFFFF; --ink:#2B1D1F; --muted:#7A6A64; --line:#E6DCD2; --wine:#7A2E3B; --wine-soft:#E9D3D2;
+  --buy:#5E7550; --hold:#A07A3C; --sell:#A5443D; --watch:#6B7380;
+  --buy-bg:#E2E6D6; --hold-bg:#EFE3CC; --sell-bg:#F0D9D5; --watch-bg:#E3E2E0;
+  --f-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --f-body:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-data:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#1D1517; --paper:#271D1F; --ink:#EEE3D6; --muted:#B3A398; --line:#3D2F30; --wine:#DFA2AA; --wine-soft:#3F2529;
+  --buy:#A3B98F; --hold:#D7B374; --sell:#E28F86; --watch:#AEB5BF;
+  --buy-bg:#2B3226; --hold-bg:#3A2F1D; --sell-bg:#3E2422; --watch-bg:#2E2D2E; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15.5px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:820px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 56px}
+header.top{padding-block:28px 14px;display:grid;gap:4px}
+.eyebrow{font-family:var(--f-display);font-style:italic;font-size:15px;color:var(--wine)}
+h1{font-family:var(--f-display);font-weight:600;font-size:clamp(32px,6.5vw,48px);line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-family:var(--f-display);font-weight:600;font-size:22px;line-height:1.2;margin:0 0 10px;text-wrap:balance}
+h3{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:16px;color:var(--wine);margin:0 0 8px}
+.note{font-size:13.5px;color:var(--muted);margin:0}
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)));padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.tabrow{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.tabrow::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid transparent;background:transparent;color:var(--muted);font:inherit;font-size:14.5px;font-weight:500;padding:6px 12px;border-radius:999px;cursor:pointer;display:flex;gap:7px;align-items:center}
+.tab:hover{color:var(--ink);border-color:var(--line)}
+.tab[aria-selected="true"]{background:var(--wine);color:var(--paper)}
+.tab:focus-visible,.row:focus-visible,a:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+.dot{width:8px;height:8px;border-radius:50%;flex:0 0 auto;display:inline-block}
+section.view{display:grid;gap:18px;padding-top:22px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}
+.plain{padding:4px 2px;min-width:0}
+.badge{display:inline-block;font-weight:600;font-size:14px;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.b-KJØP{background:var(--buy-bg);color:var(--buy)} .b-HOLD{background:var(--hold-bg);color:var(--hold)}
+.b-SELG,.b-VURDER-SALG,.b-UNNGÅ{background:var(--sell-bg);color:var(--sell)} .b-FØLG-MED{background:var(--watch-bg);color:var(--watch)}
+.c-KJØP{background:var(--buy)} .c-HOLD{background:var(--hold)} .c-SELG,.c-VURDER-SALG,.c-UNNGÅ{background:var(--sell)} .c-FØLG-MED{background:var(--watch)}
+/* forside */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:20px;align-items:center;background:var(--wine);color:var(--paper);border-radius:18px;padding:24px}
+.hero .k{font-family:var(--f-display);font-style:italic;font-size:16px;opacity:.85}
+.hero .big{font-family:var(--f-display);font-weight:600;font-size:clamp(30px,6vw,42px);line-height:1.05;margin:2px 0 10px}
+.hero p{margin:0;max-width:52ch}
+.hero svg{width:100%;height:auto;color:var(--paper)}
+@media (max-width:560px){.hero{grid-template-columns:1fr}.hero svg{max-width:200px}}
+.lede{font-family:var(--f-display);font-size:19px;line-height:1.55;margin:0;max-width:62ch}
+.lede::first-letter{float:left;font-size:3.3em;line-height:.85;padding:6px 8px 0 0;color:var(--wine);font-weight:600}
+/* aksjeside */
+.cover{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center}
+.cover .art{background:var(--wine-soft);border-radius:16px;aspect-ratio:1;max-width:100%;display:grid;place-items:center;color:var(--wine)}
+.cover .art svg{width:78%;height:auto}
+@media (max-width:520px){.cover{grid-template-columns:96px minmax(0,1fr);gap:14px}}
+.cover h2{font-size:clamp(26px,5vw,34px);margin:2px 0 8px}
+.action{font-size:16.5px;font-weight:600;margin:0}
+.quote{font-family:var(--f-display);font-size:17.5px;line-height:1.6;margin:0;padding-left:16px;border-left:2px solid var(--wine);max-width:64ch}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.stat{background:var(--paper);padding:11px 13px;min-width:0}
+.stat .k{font-size:12.5px;color:var(--muted)} .stat .v{font-family:var(--f-data);font-size:15px;font-variant-numeric:tabular-nums;font-weight:500;overflow-wrap:anywhere}
+.pos{color:var(--buy)} .neg{color:var(--sell)}
+.ladder{position:relative;height:56px;margin-top:30px}
+.zones{position:absolute;left:0;right:0;top:18px;height:12px;border-radius:6px;overflow:hidden;display:flex}
+.zones div{height:100%;opacity:.8}
+.z-buy{background:var(--buy)} .z-hold{background:var(--hold)} .z-sell{background:var(--sell)}
+.marker{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center}
+.marker .lbl{font-family:var(--f-data);font-size:12px;font-weight:500;white-space:nowrap;background:var(--wine);color:var(--paper);padding:1px 7px;border-radius:999px;transform:translateY(-22px)}
+.marker .pin{position:absolute;top:12px;width:3px;height:24px;background:var(--wine);border-radius:2px}
+.stress{position:absolute;top:34px;transform:translateX(-50%);width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:9px solid var(--muted)}
+.levels{display:grid;gap:4px;margin-top:6px}
+.lv{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;border-bottom:1px dotted var(--line);padding-block:7px}
+.lv:last-child{border-bottom:0}
+.lv b{font-family:var(--f-data);font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lv span{display:flex;gap:8px;align-items:center}
+.tri{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:8px solid var(--muted)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:500}
+td.num,th.num{text-align:right;font-family:var(--f-data);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.base td{font-weight:600}
+.row{cursor:pointer} .row:hover td{background:var(--wine-soft)}
+.row .mini{width:28px;height:28px;border-radius:8px;background:var(--wine-soft);color:var(--wine);display:inline-grid;place-items:center;vertical-align:middle;margin-right:8px}
+.row .mini svg{width:20px;height:20px}
+.score{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;font-size:14.5px}
+.score .why{grid-column:1/-1;font-size:13px;margin-bottom:8px;color:var(--muted);min-width:0}
+.pips{display:flex;gap:3px}
+.pip{width:14px;height:8px;border-radius:4px;background:var(--line)}
+.pip.on{background:var(--wine)}
+.bars{display:flex;gap:6px;align-items:stretch;height:170px;padding-top:4px}
+.bar{flex:1;display:flex;flex-direction:column;min-width:0;text-align:center}
+.bar .up,.bar .down{display:flex;flex-direction:column}
+.bar .up{justify-content:flex-end} .bar .down{justify-content:flex-start}
+.bar .fill{background:var(--wine);border-radius:4px 4px 0 0;min-height:2px;opacity:.85}
+.bar .down .fill{background:var(--sell);border-radius:0 0 4px 4px}
+.bar .val{font-family:var(--f-data);font-size:11px;font-variant-numeric:tabular-nums}
+.bar .yr{font-size:12px;color:var(--muted);border-top:1px solid var(--muted);padding-top:2px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+ul.clean{margin:0;padding-left:18px;display:grid;gap:6px}
+ul.clean li::marker{color:var(--wine)}
+a{color:var(--wine)}
+.lead{font-size:16px;margin:0;max-width:66ch}
+.foot{font-family:var(--f-display);font-style:italic;font-size:14px;color:var(--muted);margin-top:18px}
+.sens td,.sens th{text-align:center;font-family:var(--f-data);font-variant-numeric:tabular-nums;padding:6px}
+.sens td.hi{background:var(--buy-bg);color:var(--buy);font-weight:500}
+.sens td.lo{background:var(--sell-bg);color:var(--sell)}
+.sens td.mid{outline:2px solid var(--wine);outline-offset:-2px;font-weight:600}
+.aiscale{display:flex;gap:4px;margin:6px 0 10px}
+.aiscale span{flex:1;text-align:center;font-family:var(--f-data);font-size:12px;padding:4px 0;border-radius:999px;background:var(--wine-soft);color:var(--muted)}
+.aiscale span.on{background:var(--wine);color:var(--paper)}
+@media (prefers-reduced-motion:no-preference){section.view{animation:fade .25s ease-out}@keyframes fade{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:none}}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1 id="title"></h1>
+    <p class="note" id="status"></p>
+  </header>
+  <nav class="tabs" aria-label="Aksjer"><div class="tabrow" id="tabs" role="tablist"></div></nav>
+  <main id="main"></main>
+  <p class="foot">Beslutningsstøtte fra aksjeagenten, ikke finansiell rådgivning. Svar i Claude-appen med hva du velger.</p>
+</div>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+(function(){
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var main = document.getElementById('main'), tabs = document.getElementById('tabs');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function cls(a){return String(a).replace(/ /g,'-')}
+  function nf(v,d){if(v==null)return '–';return Number(v).toLocaleString('nb-NO',{minimumFractionDigits:d==null?2:d,maximumFractionDigits:d==null?2:d})}
+  function pct(v){if(v==null)return '–';return (v>0?'+':'')+nf(v,1)+' %'}
+  function sign(v){return v==null?'':(v>=0?'pos':'neg')}
+  function ret(a){if(!a.gav)return null;return (a.kurs/a.gav-1)*100}
+  function label(x){var t=String(x||'').toLowerCase();return t.charAt(0).toUpperCase()+t.slice(1)}
+  var G='<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+  var ART={CVLT:'<path d="M32 8l20 8v14c0 13-9 22-20 26-11-4-20-13-20-26V16z"/><ellipse cx="32" cy="26" rx="9" ry="3"/><path d="M23 26v10c0 2 4 3 9 3s9-1 9-3V26"/>',ANT:'<path d="M32 10L14 54M32 10l18 44M21 38h22"/>',NVDA:'<rect x="16" y="16" width="32" height="32" rx="3"/><rect x="24" y="24" width="16" height="16"/><path d="M22 10v6M32 10v6M42 10v6M22 48v6M32 48v6M42 48v6M10 22h6M10 32h6M10 42h6M48 22h6M48 32h6M48 42h6"/>',GOOGL:'<circle cx="27" cy="27" r="13"/><path d="M37 37l15 15"/><path d="M21 27h12"/>',MSFT:'<rect x="12" y="12" width="18" height="18"/><rect x="34" y="12" width="18" height="18"/><rect x="12" y="34" width="18" height="18"/><rect x="34" y="34" width="18" height="18"/>',META:'<path d="M10 40c4-16 12-22 22-4s18 12 22-4c-4-16-12-12-22 4s-18 16-22 4z"/>',ASML:'<circle cx="32" cy="34" r="18"/><path d="M18 30h28M18 38h28M26 18v32M38 18v32"/><path d="M26 6h12l-3 8h-6z"/>',
+    NKR:'<path d="M10 16v32M54 16v32"/><path d="M10 42h44"/><path d="M15 34h32l-4 7H19z"/><path d="M28 34V24l9 6"/><path d="M6 52c4-3 8-3 12 0s8 3 12 0 8-3 12 0 8 3 12 0"/><path d="M8 18h4M52 18h4"/>',
+    LOGI:'<path d="M8 28L32 14l24 14"/><path d="M12 26v26h40V26"/><path d="M20 52V38h10v14M34 52V38h10v14"/><path d="M20 44h10M34 44h10"/>',
+    PROT:'<path d="M32 10l18 7v14c0 12-8 20-18 24-10-4-18-12-18-24V17z"/><path d="M24 32l6 6 11-12"/>',
+    BOR:'<path d="M8 26h48"/><path d="M12 26v26h40V26"/><path d="M18 52V40a5 5 0 0110 0v12M36 52V40a5 5 0 0110 0v12"/><path d="M16 26l4-10h24l4 10"/>',
+    BOUV:'<rect x="14" y="16" width="36" height="24" rx="2"/><path d="M8 46h48l-4-6H12z"/><path d="M28 24l-5 4 5 4M36 24l5 4-5 4"/>',
+    MEDI:'<path d="M32 50C14 38 10 28 16 20c5-6 12-4 16 2 4-6 11-8 16-2 6 8 2 18-16 30z"/><path d="M14 33h9l3-6 5 12 4-9 2 3h13"/>',
+    KID:'<rect x="14" y="20" width="36" height="14" rx="5"/><path d="M10 30v14h44V30"/><path d="M14 44v5M50 44v5"/><path d="M22 34h20"/>',
+    EPR:'<path d="M16 22h32l-3 32H19z"/><path d="M24 22c0-10 16-10 16 0"/><path d="M24 32h16"/>'
+  };
+  function art(id){return G+(ART[id]||'<path d="M10 50h44M14 44l10-10 8 6 16-18"/><circle cx="48" cy="22" r="3"/>')+'</svg>'}
+  var HERO=G.replace('viewBox="0 0 64 64"','viewBox="0 0 120 90"')+'<path d="M8 80h104"/><path d="M14 66l20-16 16 10 22-24 18 8 20-20"/><circle cx="110" cy="24" r="4"/><path d="M20 80V70M40 80V62M60 80V66M80 80V52M100 80V44" opacity=".5"/><circle cx="34" cy="50" r="2.5"/><circle cx="50" cy="60" r="2.5"/><circle cx="72" cy="36" r="2.5"/><circle cx="90" cy="44" r="2.5"/></svg>';
+
+  document.getElementById('eyebrow').textContent = D.dato;
+  document.getElementById('title').textContent = D.tittel;
+  document.getElementById('status').textContent = D.status_note;
+
+  var views=[{id:'oversikt',navn:'Oversikt'}].concat(D.aksjer);
+  views.forEach(function(v){
+    var b=document.createElement('button');b.className='tab';b.type='button';b.setAttribute('role','tab');b.dataset.id=v.id;
+    b.innerHTML=(v.anbefaling?'<span class="dot c-'+cls(v.anbefaling)+'"></span>':'')+esc(v.id==='oversikt'?'Oversikt':v.navn);
+    b.addEventListener('click',function(){show(v.id,true)});tabs.appendChild(b);
+  });
+
+  function overview(){
+    var eier=D.aksjer.filter(function(a){return a.type==='eier'}), kand=D.aksjer.filter(function(a){return a.type!=='eier'});
+    function rows(list,own){return list.map(function(a){var r=ret(a);return '<tr class="row" tabindex="0" data-id="'+a.id+'"><td style="white-space:nowrap"><span class="mini">'+art(a.id)+'</span><b>'+esc(a.navn)+'</b></td><td><span class="badge b-'+cls(a.anbefaling)+'">'+esc(label(a.anbefaling))+'</span></td><td class="num">'+nf(a.kurs)+' '+a.valuta+'</td>'+(own?'<td class="num '+sign(r)+'">'+pct(r)+'</td>':'')+'<td class="num">'+(a.pe3==null?'–':nf(a.pe3,0))+'</td><td class="num">'+(a.nivaer?nf(a.nivaer.kjop_under)+' '+a.valuta:'–')+'</td></tr>'}).join('')}
+    var head=function(own){return '<thead><tr><th>Aksje</th><th>Råd</th><th class="num">Kurs</th>'+(own?'<th class="num">Din avk.</th>':'')+'<th class="num">P/E snitt 3 år</th><th class="num">Graham-grense</th></tr></thead>'};
+    return '<section class="view">'+
+      '<div class="hero"><div><div class="k">Konklusjon</div><div class="big">'+esc(D.mandag.handling)+'</div><p>'+esc(D.mandag.tekst)+'</p></div>'+HERO+'</div>'+
+      '<div class="plain"><h3>Graham og AI-selskapene</h3><p class="lede">'+esc(D.oppsummering)+'</p></div>'+
+      (eier.length?'<div class="panel"><h2>Din portefølje</h2><div class="scroll"><table>'+head(true)+'<tbody>'+rows(eier,true)+'</tbody></table></div></div>':'')+
+      '<div class="panel"><h2>Selskapene</h2><div class="scroll"><table>'+head(false)+'<tbody>'+rows(kand,false)+'</tbody></table></div></div>'+
+      '<div class="two"><div class="panel"><h3>Konto og skatt</h3><p class="lead" style="font-size:15px">'+esc(D.valg_forrige_uke)+'</p></div><div class="panel"><h3>Neste steg</h3><p class="lead" style="font-size:15px">'+esc(D.neste)+'</p></div></div>'+
+      (D.screening?'<div class="panel"><h2>Grahams sjekkliste</h2><ul class="clean">'+D.screening.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>':'')+
+      '<p class="note">Forventet avkastning per år = (P/E ved salg ÷ P/E i dag)^(1/n) · (1 + G) − 1, pluss utbytte. Fair P/E = 8,5 + 2G. Trykk på en aksje for detaljer.</p>'+
+    '</section>';
+  }
+
+  function ladder(a){
+    var n=a.nivaer; if(!n) return '<div class="panel"><h2>Kursnivåer</h2><p class="note">Selskapet har ikke overskudd å regne på, så Grahams prisgrenser kan ikke brukes. Etter Graham er et kjøp her spekulasjon.</p></div>';
+    var lo=Math.min(n.stress,n.kjop_under,a.kurs)*0.85, hi=Math.max(n.hold_over,a.kurs)*1.15, span=hi-lo;
+    function p(v){return ((v-lo)/span*100).toFixed(2)}
+    var w1=p(n.kjop_under), w2=(p(n.hold_over)-p(n.kjop_under)).toFixed(2), w3=(100-p(n.hold_over)).toFixed(2);
+    var zone = a.kurs<=n.kjop_under?'Kursen er under Grahams grense for defensive investorer.':(a.kurs<=n.hold_over?'Kursen er over Grahams defensive grense, men under taket for vekstselskaper.':'Kursen er over Grahams tak for vekstselskaper. Etter Graham er dette spekulasjon, ikke investering.');
+    return '<div class="panel"><h2>Kurs mot Grahams grenser</h2><p class="note">'+esc(zone)+'</p>'+
+      '<div class="ladder" role="img" aria-label="Kurs '+nf(a.kurs)+' mot kjøpsgrense '+nf(n.kjop_under)+' og holdgrense '+nf(n.hold_over)+'">'+
+      '<div class="zones"><div class="z-buy" style="width:'+w1+'%"></div><div class="z-hold" style="width:'+w2+'%"></div><div class="z-sell" style="width:'+w3+'%"></div></div>'+
+      '<div class="stress" style="left:'+p(n.stress)+'%"></div>'+
+      '<div class="marker" style="left:'+p(a.kurs)+'%"><span class="lbl">'+nf(a.kurs)+'</span><span class="pin"></span></div></div>'+
+      '<div class="levels">'+
+      '<div class="lv"><span><i class="dot c-KJØP"></i>Defensiv grense: 15 × snittresultat 3 år</span><b>'+nf(n.kjop_under)+' '+a.valuta+'</b></div>'+
+      '<div class="lv"><span><i class="dot c-HOLD"></i>Vekstselskap: 25 × snittresultat 3 år</span><b>'+nf(n.hold_over)+' '+a.valuta+'</b></div>'+
+      '<div class="lv"><span><i class="dot c-SELG"></i>Over dette: spekulasjon</span><b>'+nf(n.hold_over)+' '+a.valuta+'</b></div>'+
+      '<div class="lv"><span><i class="tri"></i>Graham: en tredel fall fra dagens kurs</span><b>'+nf(n.stress)+' '+a.valuta+' ('+pct((n.stress/a.kurs-1)*100)+')</b></div>'+
+      '</div><p class="note" style="margin-top:8px">'+esc(n.merknad)+'</p></div>';
+  }
+
+  function bars(h){
+    var vals=h.data.map(function(d){return d[1]}), pmax=Math.max(0,Math.max.apply(null,vals)), nmax=Math.max(0,-Math.min.apply(null,vals)), tot=pmax+nmax||1;
+    var upH=(pmax/tot*130), dnH=(nmax/tot*130);
+    return '<div class="panel"><h2>'+esc(h.tittel)+'</h2><div class="bars">'+h.data.map(function(d){var v=d[1];
+      return '<div class="bar"><div class="up" style="height:'+upH+'px">'+(v>=0?'<span class="val">'+nf(v,Math.abs(v)<10&&v%1?2:(v%1?1:0))+'</span><div class="fill" style="height:'+(pmax?v/pmax*(upH-18):0)+'px"></div>':'')+'</div>'+
+      '<div class="yr">'+esc(d[0])+'</div>'+
+      '<div class="down" style="height:'+dnH+'px">'+(v<0?'<div class="fill" style="height:'+(-v/nmax*(dnH-18))+'px"></div><span class="val neg">'+nf(v,1)+'</span>':'')+'</div></div>'}).join('')+'</div></div>';
+  }
+
+  function dcf(a){var d=a.dcf; if(!d) return '';
+    var rows=d.scenarier.map(function(x){return '<tr class="'+(x[0]==='Basis'?'base':'')+'"><td>'+esc(x[0])+(x[3]?' <span class="note">('+Math.round(x[3]*100)+' %)</span>':'')+'<div class="note">'+esc(x[4])+'</div></td><td class="num">'+nf(x[1])+'</td><td class="num '+sign(x[2])+'">'+pct(x[2])+'</td></tr>'}).join('');
+    var sens='<table class="sens"><thead><tr><th>g \\ WACC</th>'+d.sens.wacc.map(function(w){return '<th>'+nf(w,1)+' %</th>'}).join('')+'</tr></thead><tbody>'+d.sens.g.map(function(g,i){return '<tr><th>'+nf(g,1)+' %</th>'+d.sens.verdi[i].map(function(v,j){var c=(i===1&&j===2)?'mid':(v>d.kurs*1.2?'hi':(v<d.kurs?'lo':''));return '<td class="'+c+'">'+nf(v,0)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table>';
+    return '<div class="panel"><h2>DCF-modell</h2><div class="stats" style="margin-bottom:12px">'+
+      '<div class="stat"><div class="k">Vektet verdi per aksje</div><div class="v">'+nf(d.vektet)+' '+a.valuta+'</div></div>'+
+      '<div class="stat"><div class="k">Oppside fra '+nf(d.kurs)+'</div><div class="v '+sign(d.oppside)+'">'+pct(d.oppside)+'</div></div>'+
+      '<div class="stat"><div class="k">Kjøp med '+d.mos+' % sikkerhetsmargin</div><div class="v">'+nf(d.mos_kjop)+' '+a.valuta+'</div></div>'+
+      '<div class="stat"><div class="k">WACC</div><div class="v">'+nf(d.wacc,1)+' %</div></div>'+
+      '<div class="stat"><div class="k">Omvendt DCF: vekst kursen priser inn</div><div class="v">'+nf(d.omvendt,1)+' % i året</div></div></div>'+
+      '<div class="scroll"><table><thead><tr><th>Scenario (sannsynlighet)</th><th class="num">Verdi</th><th class="num">Oppside</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
+      '<h3 style="margin-top:14px">Sensitivitet: verdi per aksje ved ulik WACC og evig vekst (g)</h3><div class="scroll">'+sens+'</div>'+
+      '<p class="note" style="margin-top:8px">Grønt er over 20 % oppside, rødt er under dagens kurs. Rammen markerer basis.</p></div>';
+  }
+  function ai(a){if(!a.ai)return '';var sc='';for(var i=-2;i<=2;i++)sc+='<span class="'+(i===a.ai.score?'on':'')+'">'+(i>0?'+':'')+i+'</span>';
+    return '<div class="panel"><h2>Digitalisering og AI</h2><div class="aiscale" aria-label="AI-vurdering '+a.ai.score+'">'+sc+'</div><p class="lead" style="font-size:15px">'+esc(a.ai.tekst)+'</p><p class="note">Skala fra −2 (stor trussel) til +2 (klar vinner).</p></div>';
+  }
+
+  function dyp(a){if(!a.dypdykk)return '';
+    return '<div class="panel"><div class="eyebrow">Dypdykk</div><h2>'+esc(a.navn)+' fra børsnotering til i dag</h2><div style="display:grid;gap:14px">'+a.dypdykk.map(function(x){return '<div><h3>'+esc(x[0])+'</h3><p class="lead" style="font-size:15px">'+esc(x[1])+'</p></div>'}).join('')+'</div></div>';
+  }
+  function stock(a){
+    var r=ret(a), own=a.type==='eier';
+    var st=[['Kurs ('+a.kursdato+')',nf(a.kurs)+' '+a.valuta+(a.kurs_gammel?'<div class="neg" style="font-size:13px;font-weight:600">Gammel kurs. Ingen ordre bygger på den.</div>':'')]];
+    if(own){st.push(['Antall',nf(a.antall,0)]);st.push(['GAV',nf(a.gav)+' '+a.valuta]);st.push(['Verdi',nf(a.kurs*a.antall,0)+' '+a.valuta]);st.push(['Din avkastning','<span class="'+sign(r)+'">'+pct(r)+'</span>'])}
+    if(a.forv_avk!=null)st.push(['Forventet avkastning/år ('+a.horisont+')',a.forv_avk==null?'Ikke beregnet':'<span class="'+sign(a.forv_avk-15)+'">'+nf(a.forv_avk,0)+' %</span>']);
+    var html='<section class="view">'+
+      '<div class="cover"><div class="art">'+art(a.id)+'</div><div style="min-width:0"><div class="eyebrow">'+(own?'Du eier denne':'Vurdert selskap')+'</div><h2>'+esc(a.navn)+'</h2><span class="badge b-'+cls(a.anbefaling)+'">'+esc(label(a.anbefaling))+'</span></div></div>'+
+      '<p class="action">'+esc(a.anbefaling_tekst)+'</p>'+
+      '<p class="quote">'+esc(a.kort)+'</p>'+
+      '<div class="stats">'+st.map(function(s){return '<div class="stat"><div class="k">'+esc(s[0])+'</div><div class="v">'+s[1]+'</div></div>'}).join('')+'</div>'+
+      ladder(a)+dcf(a)+ai(a)+dyp(a);
+    if(a.scenarier&&a.scenarier.length){html+='<div class="panel"><h2>Scenarier</h2><div class="scroll"><table><thead><tr><th>Scenario</th><th>Vekst</th><th>Ved salg</th><th class="num">Avk./år</th></tr></thead><tbody>'+
+      a.scenarier.map(function(s){return '<tr class="'+(s[0]==='Basis'?'base':'')+'"><td>'+esc(s[0])+'</td><td>'+esc(s[1])+'</td><td>'+esc(s[2])+'</td><td class="num '+sign(s[3]-15)+'">'+pct(s[3])+'</td></tr>'}).join('')+'</tbody></table></div><p class="note" style="margin-top:8px">Grønt betyr over kravet ditt på 15 %.</p></div>';}
+    html+='<div class="panel"><h2>Nøkkeltall</h2><div class="stats">'+a.nokkeltall.map(function(s){return '<div class="stat"><div class="k">'+esc(s[0])+'</div><div class="v">'+esc(s[1])+'</div></div>'}).join('')+'</div></div>';
+    html+='<div class="two">'+bars(a.historikk)+'<div class="panel"><h2>Kvalitet (1–5)</h2><div class="score">'+a.buffett.map(function(b){var p='';for(var i=1;i<=5;i++)p+='<span class="pip'+(i<=b[1]?' on':'')+'"></span>';return '<span>'+esc(b[0])+'</span><span class="pips" aria-label="'+b[1]+' av 5">'+p+'</span><span class="why">'+esc(b[2])+'</span>'}).join('')+'</div></div></div>';
+    html+='<div class="two"><div class="panel"><h2>Nytt siden sist</h2><ul class="clean">'+a.nytt.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div><div class="panel"><h2>Risiko</h2><ul class="clean">'+a.risiko.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div></div>';
+    html+='<div class="panel"><h3>Kilder</h3><ul class="clean">'+a.kilder.map(function(k){return '<li><a href="'+esc(k[1])+'" target="_blank" rel="noopener">'+esc(k[0])+'</a></li>'}).join('')+'</ul></div>';
+    return html+'</section>';
+  }
+
+  function show(id,push){
+    var v=views.filter(function(x){return x.id===id})[0]||views[0];
+    main.innerHTML = v.id==='oversikt'?overview():stock(v);
+    Array.prototype.forEach.call(tabs.children,function(b){var on=b.dataset.id===v.id;b.setAttribute('aria-selected',on);if(on&&push)b.scrollIntoView({block:'nearest',inline:'center'})});
+    main.querySelectorAll('.row').forEach(function(r){r.addEventListener('click',function(){show(r.dataset.id,true);window.scrollTo(0,0)});r.addEventListener('keydown',function(e){if(e.key==='Enter')r.click()})});
+    if(push){try{history.replaceState(null,'','#'+v.id)}catch(e){}}
+  }
+  show((location.hash||'').slice(1)||'oversikt',false);
+})();
+</script>
