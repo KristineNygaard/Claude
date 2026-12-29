@@ -1,10 +1,10 @@
 {
  "tittel": "AI og tech etter Graham",
  "dato": "29. desember 2026",
- "status_note": "Sju store teknologiselskaper vurdert etter Benjamin Grahams kriterier for defensive investorer. Amerikanske kurser er sluttkurser 24.12, Anthropic 28.12. ASML-kursen er ikke bekreftet.",
+ "status_note": "Ni store teknologiselskaper vurdert etter Benjamin Grahams kriterier for defensive investorer. Amerikanske kurser er sluttkurser 24.12, Anthropic 28.12. ASML-kursen er ikke bekreftet.",
  "mandag": {
   "handling": "Ingen kjøp nå",
-  "tekst": "Ingen av de sju består Grahams test. Alle koster mer enn 15 ganger snittresultatet de siste tre årene, og de fleste mer enn det dobbelte. Microsoft er best på kvalitet og ASML er det eneste du kan eie på aksjesparekontoen. Begge er verdt å følge, men ikke til dagens pris. Anthropic og Commvault ville Graham kalt spekulasjon."
+  "tekst": "Ingen av de ni består Grahams test. Alle koster mer enn 15 ganger snittresultatet de siste tre årene, og de fleste mer enn det dobbelte. Microsoft er best på kvalitet og ASML er det eneste du kan eie på aksjesparekontoen. Begge er verdt å følge, men ikke til dagens pris. Apple er svært lønnsomt, men dyrt. Amazon, Anthropic og Commvault ville Graham kalt spekulasjon."
  },
  "oppsummering": "Graham skilte skarpt mellom investering og spekulasjon. En investering gir trygghet for pengene og en rimelig avkastning etter grundig analyse. Alt annet er spekulasjon. Det gjør denne rapporten krevende for de store AI-selskapene. De er blant verdens beste bedrifter, med høye marginer og sterke konkurransefortrinn. Likevel priser markedet dem som om veksten skal fortsette i mange år. Graham ville sagt at et godt selskap kan være en dårlig investering hvis du betaler for mye. Det mest interessante funnet er Nvidia. På dagens resultat er den akkurat billig nok, men styringsproblemene gjør at sikkerhetsmarginen er mindre enn tallene viser.",
  "valg_forrige_uke": "Bare ASML kan eies på aksjesparekontoen, fordi den er notert i EØS. De andre seks må kjøpes på en vanlig aksjekonto. Der skattlegges gevinsten hver gang du selger, i stedet for først når du tar pengene ut. Utbytte fra USA får i tillegg 15 % kildeskatt hvis W-8BEN-skjemaet er fylt ut. Sjekk gjeldende skattesatser hos Skatteetaten før du bestemmer deg.",
@@ -13,7 +13,9 @@
   "Kriteriene er Grahams sju krav til defensive investorer: stort selskap, sterk balanse, ingen underskudd på ti år, utbytte i 20 år, minst en tredel resultatvekst på ti år, P/E under 15 på snitt tre år og P/B under 1,5.",
   "Microsoft: 5 av 7. Feiler bare på pris.",
   "Nvidia, Alphabet og ASML: 4 av 7. Feiler på pris og utbyttehistorikk.",
+  "Apple: 3 av 7. Feiler på pris, utbyttehistorikk og likviditetsgrad.",
   "Meta: 3 av 7. Feiler også på balanse.",
+  "Amazon: 2 av 7. Feiler også på stabil inntjening og balanse.",
   "Commvault og Anthropic: 1 av 7. Bare størrelsen holder.",
   "Ingen av selskapene står på Oljefondets utelukkelsesliste."
  ],
@@ -689,6 +691,193 @@
    "pe3": 36
   },
   {
+   "id": "AAPL",
+   "navn": "Apple",
+   "type": "kandidat",
+   "anbefaling": "FØLG MED",
+   "pe3": 46,
+   "anbefaling_tekst": "Svært lønnsomt og stabilt, men aksjen koster ca. 46 ganger snittresultatet. Interessant først under ca. 190 dollar.",
+   "kurs": 345.67,
+   "valuta": "USD",
+   "kursdato": "24.12.2026",
+   "antall": null,
+   "gav": null,
+   "forv_avk": null,
+   "horisont": "3 år",
+   "kort": "Apple har ikke hatt et eneste underskuddsår det siste tiåret og tjente 136 mrd. dollar i fri kontantstrøm i fjor. Det er omtrent dobbelt så mye som Microsoft, Meta, Alphabet og Amazon til sammen, fordi Apple bruker lite penger på egne AI-datasentre. Graham ville likevel ikke kjøpt til dagens pris. Aksjen steg 27 % i 2026 mens resultatet per aksje økte 20 %, og analytikerne venter bare ca. 5 % vekst neste år. Når prisen stiger raskere enn inntjeningen, krymper sikkerhetsmarginen.",
+   "nivaer": {
+    "kjop_under": 112.6,
+    "hold_over": 187.8,
+    "stress": 230.4,
+    "merknad": "Snittresultat per aksje siste tre år er 7,51. Graham godtar for en defensiv investor høyst 15 ganger dette. 25 ganger er hans øvre tak for selskaper med sterk vekst. Den grå streken viser et fall på en tredel, som Graham regner som sannsynlig for de fleste aksjer i løpet av fem år."
+   },
+   "nokkeltall": [
+    [
+     "Graham-test",
+     "3 av 7 bestått"
+    ],
+    [
+     "Omsetning FY26",
+     "478,8 mrd. USD (+15 %)"
+    ],
+    [
+     "Resultat per aksje FY26",
+     "8,98 USD (+20 %)"
+    ],
+    [
+     "P/E siste 12 mnd",
+     "ca. 38"
+    ],
+    [
+     "P/E på snitt 3 år",
+     "ca. 46"
+    ],
+    [
+     "P/B",
+     "ca. 45"
+    ],
+    [
+     "Fri kontantstrøm FY26",
+     "ca. 136 mrd. USD (+38 %)"
+    ],
+    [
+     "Netto kontanter",
+     "ca. 57 mrd. USD"
+    ],
+    [
+     "Likviditetsgrad",
+     "ca. 1,0 (Graham krever 2)"
+    ],
+    [
+     "Utbytte",
+     "1,08 USD i året, 0,3 %, siden 2012"
+    ],
+    [
+     "Tilbakekjøp FY26",
+     "86,4 mrd. USD"
+    ],
+    [
+     "Kan eies på ASK",
+     "Nei, notert i USA"
+    ]
+   ],
+   "scenarier": [],
+   "buffett": [
+    [
+     "Forståelig",
+     5,
+     "Telefoner, PC-er og tjenester"
+    ],
+    [
+     "Konkurransefortrinn",
+     5,
+     "Merkevare og et økosystem som binder kundene"
+    ],
+    [
+     "Stabil inntjening",
+     5,
+     "Ingen underskudd på over ti år"
+    ],
+    [
+     "Balanse",
+     4,
+     "Netto kontanter, men lav likviditetsgrad"
+    ],
+    [
+     "Ledelse",
+     4,
+     "Ny toppsjef fra september, store tilbakekjøp"
+    ]
+   ],
+   "historikk": {
+    "tittel": "Resultat per aksje (USD, regnskapsår til september)",
+    "data": [
+     [
+      "16",
+      2.08
+     ],
+     [
+      "17",
+      2.3
+     ],
+     [
+      "18",
+      2.98
+     ],
+     [
+      "19",
+      2.97
+     ],
+     [
+      "20",
+      3.28
+     ],
+     [
+      "21",
+      5.61
+     ],
+     [
+      "22",
+      6.11
+     ],
+     [
+      "23",
+      6.13
+     ],
+     [
+      "24",
+      6.08
+     ],
+     [
+      "25",
+      7.46
+     ],
+     [
+      "26",
+      8.98
+     ]
+    ]
+   },
+   "nytt": [
+    "John Ternus ble toppsjef 1.9, Tim Cook er styreleder",
+    "Q4 FY26: omsetning 114,5 mrd. USD (+12 %), iPhone +17 %",
+    "Svakere marginveiledning på grunn av rekordhøye minnepriser",
+    "Seks analytikere anbefaler salg inn i 2027"
+   ],
+   "risiko": [
+    "Høyere minnepriser presser marginene i 2027",
+    "Apple kan havne bak i AI, og Siri-AI er forsinket i EU",
+    "Konkurransesaker i USA og EU",
+    "Kursen har steget mer enn resultatet"
+   ],
+   "kilder": [
+    [
+     "Apple Q4 FY26 (9to5Mac)",
+     "https://9to5mac.com/2026/11/02/apple-reports-q4-2026-earnings/"
+    ],
+    [
+     "Resultathistorikk",
+     "https://www.macrotrends.net/stocks/charts/aapl/apple/eps-earnings-per-share-diluted"
+    ],
+    [
+     "Fri kontantstrøm",
+     "https://macdailynews.com/2026/12/04/apples-capital-light-ai-strategy-propels-free-cash-flow-to-136-1-billion-in-fiscal-2026/"
+    ],
+    [
+     "Kurs",
+     "https://kalkine.com/news/technology/apple-nasdaqaapl-stock-edges-up-with-memory-supply-deal-and-late-january-earnings-in-focus"
+    ],
+    [
+     "Ny toppsjef",
+     "https://9to5mac.com/2026/04/20/apple-ceo-tim-cook-stepping-down-john-ternus/"
+    ]
+   ],
+   "ai": {
+    "score": 0,
+    "tekst": "Apple satser på å kjøpe AI fra andre i stedet for å bygge egne datasentre. Det sparer store summer og gir høy kontantstrøm. Risikoen er at AI endrer hvordan folk bruker telefonen, og at Apple ikke eier den viktigste teknologien selv."
+   }
+  },
+  {
    "id": "META",
    "navn": "Meta Platforms",
    "type": "kandidat",
@@ -849,6 +1038,189 @@
     "tekst": "AI gjør annonsene til Meta mer treffsikre og har løftet veksten. Samtidig er selskapet blant dem som bruker mest på AI uten en klar plan for hvordan investeringene skal betale seg."
    },
    "pe3": 36
+  },
+  {
+   "id": "AMZN",
+   "navn": "Amazon",
+   "type": "kandidat",
+   "anbefaling": "UNNGÅ",
+   "pe3": 53,
+   "anbefaling_tekst": "Sterk vekst i AWS, men negativ fri kontantstrøm, raskt økende gjeld og underskudd i 2022. Består bare 2 av 7 Graham-kriterier.",
+   "kurs": 274.21,
+   "valuta": "USD",
+   "kursdato": "24.12.2026",
+   "antall": null,
+   "gav": null,
+   "forv_avk": null,
+   "horisont": "3 år",
+   "kort": "Amazon ser rimelig ut med P/E rundt 22, men en stor del av resultatet siste 12 måneder, ca. 69 mrd. dollar før skatt, er verdiøkning på eierandelen i Anthropic og ikke penger fra driften. Den underliggende driften går godt. AWS vokser 39 %, og driftsmarginen er rekordhøy. Problemet er investeringene. Amazon bruker ca. 220 mrd. dollar på datasentre i år, og den frie kontantstrømmen er blitt negativ med 42 mrd. dollar. Den langsiktige gjelden økte med 44 mrd. dollar på ett kvartal. Graham ville ikke kalt et selskap som låner for å investere en trygg investering. Amazon eier også en stor andel i Anthropic, som laget meg, så også her har jeg en interessekonflikt.",
+   "nivaer": {
+    "kjop_under": 78.0,
+    "hold_over": 130.0,
+    "stress": 182.8,
+    "merknad": "Snittresultat per aksje siste tre år er 5,2. Graham godtar for en defensiv investor høyst 15 ganger dette. 25 ganger er hans øvre tak for selskaper med sterk vekst. Den grå streken viser et fall på en tredel, som Graham regner som sannsynlig for de fleste aksjer i løpet av fem år."
+   },
+   "nokkeltall": [
+    [
+     "Graham-test",
+     "2 av 7 bestått"
+    ],
+    [
+     "Omsetning Q3 2026",
+     "201,9 mrd. USD (+12 %)"
+    ],
+    [
+     "AWS Q3",
+     "46,0 mrd. USD (+39 %)"
+    ],
+    [
+     "Driftsmargin Q3",
+     "13,9 % (rekord)"
+    ],
+    [
+     "Resultat per aksje siste 12 mnd",
+     "12,37 USD, oppblåst av Anthropic-gevinster"
+    ],
+    [
+     "P/E siste 12 mnd",
+     "ca. 22"
+    ],
+    [
+     "P/E på snitt 3 år",
+     "ca. 53"
+    ],
+    [
+     "Fri kontantstrøm 12 mnd",
+     "−42,4 mrd. USD"
+    ],
+    [
+     "Investeringer 2026",
+     "ca. 220 mrd. USD"
+    ],
+    [
+     "Kontanter og gjeld",
+     "114 mrd. mot 173 mrd. langsiktig gjeld"
+    ],
+    [
+     "Utbytte",
+     "Ingen"
+    ],
+    [
+     "Kan eies på ASK",
+     "Nei, notert i USA"
+    ]
+   ],
+   "scenarier": [],
+   "buffett": [
+    [
+     "Forståelig",
+     4,
+     "Netthandel, sky (AWS) og annonser"
+    ],
+    [
+     "Konkurransefortrinn",
+     5,
+     "Logistikk og AWS er vanskelig å kopiere"
+    ],
+    [
+     "Stabil inntjening",
+     2,
+     "Underskudd i 2022, gevinster blåser opp 2026"
+    ],
+    [
+     "Balanse",
+     2,
+     "Gjelden vokser raskere enn kontantene"
+    ],
+    [
+     "Ledelse",
+     3,
+     "Investerer tungt, betaler ikke utbytte"
+    ]
+   ],
+   "historikk": {
+    "tittel": "Resultat per aksje (USD)",
+    "data": [
+     [
+      "2016",
+      0.25
+     ],
+     [
+      "2017",
+      0.31
+     ],
+     [
+      "2018",
+      1.01
+     ],
+     [
+      "2019",
+      1.15
+     ],
+     [
+      "2020",
+      2.09
+     ],
+     [
+      "2021",
+      3.24
+     ],
+     [
+      "2022",
+      -0.27
+     ],
+     [
+      "2023",
+      2.9
+     ],
+     [
+      "2024",
+      5.53
+     ],
+     [
+      "2025",
+      7.17
+     ]
+    ]
+   },
+   "nytt": [
+    "Q3: AWS vokste 39 %, raskest på ca. fem år",
+    "Q4-veiledning: omsetning 240–247 mrd. USD",
+    "Over 30 000 stillinger kuttet siden oktober 2025",
+    "Konkurransesaken fra FTC starter 29.3.2027"
+   ],
+   "risiko": [
+    "Investeringene i AI kan gi lav avkastning",
+    "Resultatet avhenger av verdien på Anthropic-andelen",
+    "Konkurransesaken kan ramme Prime",
+    "Interessekonflikt: Amazon eier en stor andel i Anthropic"
+   ],
+   "kilder": [
+    [
+     "Amazon Q3 2026",
+     "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report"
+    ],
+    [
+     "Resultathistorikk",
+     "https://www.macrotrends.net/stocks/charts/AMZN/amazon/eps-earnings-per-share-diluted/1000"
+    ],
+    [
+     "Negativ kontantstrøm",
+     "https://www.neoteo.com/en/amazon-q3-2026-earnings-aws-grew-39-12-month-free-cash-flow-turned-negative"
+    ],
+    [
+     "Kurs",
+     "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-23-2026/"
+    ],
+    [
+     "FTC-saken",
+     "https://www.techi.com/amazon-ftc-antitrust-trial-prime-claims-ruling/"
+    ]
+   ],
+   "ai": {
+    "score": 2,
+    "tekst": "AWS er en av de største leverandørene av AI-kapasitet, og veksten akselererer. Prisen for det er enorme investeringer som foreløpig gjør kontantstrømmen negativ."
+   }
   },
   {
    "id": "CVLT",
